@@ -14,12 +14,20 @@ Description: The user wants to view a list of their problems. The view should in
 
 ID: UC-03
 
+Title: Create a profile
+Primary Actor: Patient
+Description: The patient needs to create a profile with a unique user id and contact information. 
+Pre-condition: Patient must be able to open the system. 
+Post-condition: Patient can create problems, edit and add records using the specified user id. 
+
+ID: UC-04
+
 Title: Create username
 Primary Actor: Patient
 Description: The patient needs to create a unique username. 
 Pre-condition: Patient must be able to open the system. 
 
-ID: UC-04
+ID: UC-05
 
 Title: Add record to existing problem
 Primary Actor: Patient
@@ -27,7 +35,7 @@ Description: Patients wants to add a photo, location and/or comment to existing 
 Pre-condition: Actor must have selected the problem for viewing. 
 Post-condition: The added record must be associated with the selected problem. Care-providers can view the record.
 
-ID: UC-05
+ID: UC-06
 
 Title: View patients
 Primary Actor: Care provider
@@ -35,8 +43,16 @@ Description: The care provider wants to view a list of his/her assigned patients
 Pre-condition: The care provider has internet access. 
 Post-condition: Care provider views patients that they are assigned to.
 
-ID: UC-06
+ID: UC-07
 
 Title: Add patients
 Primary Actor: Care provider
-Description: The care provider wants to add an assigned patient.  
+Description: The care provider wants to add an assigned patient.
+
+ID: UC-08
+
+Title: Add comments to problem
+Primary Actor: Care Provider
+Description: The care provider wants to add a comment to a patient's problem.
+Pre-condition: Care provider has selected the patient for viewing. 
+Post-condition: The comment is associated with the patient's problem. The patient should be able to view the comment when viewing the problem. 
