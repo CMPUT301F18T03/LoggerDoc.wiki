@@ -33,4 +33,10 @@ Title: View patients
 Primary Actor: Care provider
 Description: The care provider wants to view a list of his/her assigned patients. 
 Pre-condition: The care provider has internet access. 
-Post-condition: Care provider views patients that they are assigned to. 
+Post-condition: Care provider views patients that they are assigned to.
+
+ID: UC-06
+
+Title: Add patients
+Primary Actor: Care provider
+Description: The care provider wants to add an assigned patient.  
