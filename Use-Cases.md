@@ -1,67 +1,142 @@
-ID: UC-01
+**ID: UC-01**
 
 Title: Add a problem
+
 Primary Actor: Patient
-Description: The user wants to add a new problem. 
+
+Description: The user wants to add a new problem.
+ 
 Pre-condition: Patient must have a login. 
+
 Post-condition: Patient can view, edit, and delete the problem when viewing the problem. The patient can also add records to the problem when viewing the problem. 
 
-ID: UC-02
+**ID: UC-02**
 
 Title: Browse problems
+
 Primary Actor: Patient
+
 Description: The user wants to view a list of their problems. The view should include the titles, dates and number of records of the problems. 
 
-ID: UC-03
+**ID: UC-03**
 
 Title: Create a profile
+
 Primary Actor: Patient
+
 Description: The patient needs to create a profile with a unique user id and contact information. 
+
 Pre-condition: Patient must be able to open the system. 
+
 Post-condition: Patient can create problems, edit and add records using the specified user id. 
 
-ID: UC-04
+**ID: UC-04**
 
 Title: Create user id
+
 Primary Actor: Patient
+
 Description: The patient needs to create a unique user id 
+
 Pre-condition: Patient must be creating a profile. 
+
 Post-condition: The user id is unique and is at least eight characters.
 
-ID: UC-05
+**ID: UC-05**
 
 Title: Edit Contact Information
+
 Primary Actor: Patient
+
 Description: The patient needs to edit his/her contact information in his/her profile. 
+
 Pre-condition: Patient is viewing his/her profile. 
+
 Post-condition: Patient's profile is updated with the new contact information. 
 
-ID: UC-06
+**ID: UC-06**
 
 Title: Add record to existing problem
+
 Primary Actor: Patient
+
 Description: Patients wants to add a photo, location and/or comment to existing problem. 
+
 Pre-condition: Actor must have selected the problem for viewing. 
+
 Post-condition: The added record must be associated with the selected problem. Care-providers can view the record.
 
-ID: UC-07
+**ID: UC-07**
 
 Title: View patients
+
 Primary Actor: Care provider
+
 Description: The care provider wants to view a list of his/her assigned patients. 
+
 Pre-condition: The care provider has internet access. 
+
 Post-condition: Care provider views patients that they are assigned to.
 
-ID: UC-08
+**ID: UC-08**
 
 Title: Add patients
+
 Primary Actor: Care provider
+
 Description: The care provider wants to add an assigned patient.
 
-ID: UC-09
+**ID: UC-09**
 
 Title: Add comments to problem
+
 Primary Actor: Care Provider
+
 Description: The care provider wants to add a comment to a patient's problem.
+
 Pre-condition: Care provider has selected the patient for viewing. 
+
 Post-condition: The comment is associated with the patient's problem. The patient should be able to view the comment when viewing the problem. 
+
+**ID: UC-10**
+
+Title: Add a photograph to a record
+
+Primary Actor: Patient
+
+Description: The patient needs to add a photograph to a record for a problem. 
+
+Pre-condition: The patient is viewing the problem (or record?). 
+
+Post-condition: The photograph is added to the record, and is available for viewing by the care provider and patient. 
+
+Main Success:
+
+1. User selects to attach a picture. 
+
+2. Displays choice of taking photo or gallery
+
+3. Chooses photo
+
+4. Check size of the photo
+
+5. Add photo to the record. 
+
+**ID: UC-11**
+
+Title: Check photo size
+
+Primary Actor: System Administrator
+
+Description: No photos attached can be larger than 65536 bytes in size.
+
+Pre-condition: The patient has selected a photo to add. 
+
+Post-condition: The photograph is accepted if it is less than 65536 bytes in size. Otherwise, it is rejected. 
+
+Main Success:
+
+1. User selects photo to attach to record. 
+
+2. 
+
