@@ -26,3 +26,11 @@ Primary Actor: Patient
 Description: Patients wants to add a photo, location and/or comment to existing problem. 
 Pre-condition: Actor must have selected the problem for viewing. 
 Post-condition: The added record must be associated with the selected problem. Care-providers can view the record.
+
+ID: UC-05
+
+Title: View patients
+Primary Actor: Care provider
+Description: The care provider wants to view a list of his/her assigned patients. 
+Pre-condition: The care provider has internet access. 
+Post-condition: Care provider views patients that they are assigned to. 
