@@ -1,14 +1,27 @@
-**ID: UC-01**
 
-Title: Add a problem
+|**ID:**       |**UC-01**|
+|--------------|---------------------------------------|
+|**Title**       |Add a problem|
+|**Primary Actor**|Patient      |
+|**Description**  |The user wants to add a new problem|
+|**Pre-condition**| Patient must have a login         |
+|**Post-condition**| Patient can view, edit, and delete the problem when viewing the problem. The patient can also add records to the problem when viewing the problem|
+|**Flow**:| |
+|1.| User selects the "+" button to create a problem|
+|2.| User inputs the title of the problem|
+|3.| User inputs the start date|
+|4.| User inputs brief description of the problem|
+|5.| User selects "CREATE" button and the information is saved"|
+|6.| The application shows the problem in a list of problems?
+|**Exceptions**||
+|2.1| User inputs a title that is longer than 30 characters|
+|2.1.1| The application needs to somehow restrict the user input beyond 30 characters|
+|4.1| User inputs a description that is longer than 300 characters|
+|4.1.1|The application needs to somehow restrict the user inputs beyond 300 characters|
+|6.1| User leaves the title, start date and description empty|
+|6.1.1| The application doesn't create problem. Should it display an error message?|
+|6.1.2| The application should return to 2?|
 
-Primary Actor: Patient
-
-Description: The user wants to add a new problem.
- 
-Pre-condition: Patient must have a login. 
-
-Post-condition: Patient can view, edit, and delete the problem when viewing the problem. The patient can also add records to the problem when viewing the problem. 
 
 **ID: UC-02**
 
@@ -139,4 +152,3 @@ Main Success:
 1. User selects photo to attach to record. 
 
 2. 
-
