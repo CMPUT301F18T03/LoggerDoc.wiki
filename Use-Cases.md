@@ -69,31 +69,42 @@
 |2.| The user is taken back to the "Browse Problems" page and the deleted problem is no longer there|
 
 |**ID**|**UC-05**|
+|-----------------|----------------|
 |**Title**|Add a record to a problem|
 |**Primary Actor**|Patient|
-Title: Create a profile
+|**Description**|The user would like to add a photograph, location or comment to an existing problem|
+|**Pre-condition**|The user has selected a problem for viewing|
+|**Post-condition|The added record is saved and associated with the selected problem|
+|**Flow:**||
+|1.| The user selects the "Add a record" button"|
+|2.| The user|
 
-Primary Actor: Patient
+|**ID**|**UC-06**|
+|-------------------|----------------------|
+|**Title**|Create a profile|
+|**Primary Actor**|Patient|
+|**Description**|The patient needs to create a profile with a unique user and contact information| 
+|**Pre-condition**|Patient must be able to open the application|
+|**Post-condition**|Patient can create problems, edit and add records using the specified user id|
+|**Flow:**||
+|1.|User creates a user ID|
+|2.|Application checks if the user ID is taken|
+|3.|User inputs an email address|
+|4.|User inputs a phone number|
+|5.|User clicks "Create profile" button|
+|6.|User can log in to the application with their unique user ID.|
+|**Exceptions:**||
+|1.1| User inputs a user ID that is shorter than 8 characters|
+|1.1.2| The applications shows an error message and returns to 1|
+|2.1| The user ID is taken. 
+|2.1.2|The application shows an error message and returns to 1|
+|5.1| One of the fields (user ID, email address or phone number is blank|
+|5.1.2|Field is highlighted in red and the profile is not created|
 
-Description: The patient needs to create a profile with a unique user id and contact information. 
 
-Pre-condition: Patient must be able to open the system. 
-
-Post-condition: Patient can create problems, edit and add records using the specified user id. 
-
-
-
-Title: Create user id
-
-Primary Actor: Patient
-
-Description: The patient needs to create a unique user id 
-
-Pre-condition: Patient must be creating a profile. 
 
 Post-condition: The user id is unique and is at least eight characters.
 
-**ID: UC-05**
 
 Title: Edit Contact Information
 
@@ -104,8 +115,6 @@ Description: The patient needs to edit his/her contact information in his/her pr
 Pre-condition: Patient is viewing his/her profile. 
 
 Post-condition: Patient's profile is updated with the new contact information. 
-
-**ID: UC-06**
 
 **ID: UC-07**
 
