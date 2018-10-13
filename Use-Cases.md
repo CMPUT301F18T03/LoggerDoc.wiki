@@ -144,24 +144,52 @@
 |2.2| The applications shows an empty string with "No patients to show" text|
 
 |**ID**|**UC-09**|
-Title: Add patients
+|-------------|-------------|
+|**Title**|Add patients|
+|**Primary Actor**|Care provider|
+|**Description**| The care provider wants to add an assigned patient|
+|**Pre-condition**|User select the "+ patients" button|
+|**Post-condition**|User can browse the patients problems and add comments to the problem|
+|**Flow:**| |
+|1.| User inputs the user ID of the patient|
+|2.| System checks if the user ID is valid|
+|3.| User selects "Add" button|
+|**Exception:**||
+|2.1| The user ID inputted is invalid|
+|2.1.2| The application shows an error message. It then returns to 1.|
 
-Primary Actor: Care provider
+|**ID**|**UC-10**|
+|-------------|-------------|
+|**Title**|Browse problems of a patient|
+|**Primary Actor**|Care provider|
+|**Description**|The care provider would like to look at the problems of the specified patient|
+|**Pre-condition**|User must be looking at the list of assigned patients|
+|**Post-condition**|N/A|
+|**Flow:**| |
+|1.|User selects a patient|
+|2.|List of the select patient's problems is shown|
 
-Description: The care provider wants to add an assigned patient.
+|**ID**|**UC-11**|
+|-------------|-------------|
+|**Title**|Add comments to problem|
+|**Primary Actor**|Care Provider|
+|**Description**|The care provider wants to add a comment to a patient's problem|
+|**Pre-condition**|User is viewing a patient|
+|**Post-condition**|The comment is associated with the patient's problem. The patient should be able to view the comment when viewing the problem|
+|**Flow:**| |
+|1.|The user selects a problem|
+|2.|The application takes the user to a screen where all the record of the problem is shown?
+|3.|The user selects "Add a comment" button|
+|4.|The user adds a comment|
+|5.|The user presses "Save" button|
+|6.|The comment is then saved and associated with the selected problem.|
+|**Exception:**||
+|5.1|The comment field is empty.
+|5.1.2|The application asks if the user is sure they want to save an empty comment?|
+|5.1.2.1|If the user selects yes, then go to 6.| 
+|5.1.2.2|If the user selects no, then go to 4. 
 
-Title: Add comments to problem
-
-Primary Actor: Care Provider
-
-Description: The care provider wants to add a comment to a patient's problem.
-
-Pre-condition: Care provider has selected the patient for viewing. 
-
-Post-condition: The comment is associated with the patient's problem. The patient should be able to view the comment when viewing the problem. 
-
-**ID: UC-10**
-
+|**ID**|**UC-12**|
 Title: Add a photograph to a record
 
 Primary Actor: Patient
