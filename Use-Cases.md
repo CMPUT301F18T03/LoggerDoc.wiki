@@ -50,9 +50,27 @@
 |4.|User selects "Save" button|
 |5.|The application shows the problem in the list from "Browse Problems?"|
 |**Exceptions**| |
-|3.1| User leaves the title, start date or description empty"
-|3.1.1|
+|3.1|User leaves the title, start date or description empty"|
+|3.1.1|Field is highlighted in red and the changes are not saved|
+|3.2|User edits the title and the input is more than 30 characters|
+|3.2.1|Application shows an error message and restricts the user input|
+|3.3|User edits the description and the input is more than 300 characters|
+|3.3.1|Application shows an error message and restricts the user input|
 
+|**ID**|**UC-04**|
+|----------|-----------------|
+|**Title**|Delete a problem|
+|**Primary Actor**|Patient|
+|**Description**|The user wants to delete a problem|
+|**Pre-condition**|The user has selected the problem for viewing|
+|**Post-condition**|The problem is no longer shown in the "Browse Problems" page|
+|**Flow:**| |
+|1.| The user selects the "Delete" button.
+|2.| The user is taken back to the "Browse Problems" page and the deleted problem is no longer there|
+
+|**ID**|**UC-05**|
+|**Title**|Add a record to a problem|
+|**Primary Actor**|Patient|
 Title: Create a profile
 
 Primary Actor: Patient
@@ -63,7 +81,7 @@ Pre-condition: Patient must be able to open the system.
 
 Post-condition: Patient can create problems, edit and add records using the specified user id. 
 
-**ID: UC-04**
+
 
 Title: Create user id
 
