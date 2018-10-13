@@ -36,7 +36,7 @@
 |2.1| There are no problems shown.|
 |2.2| The applications shows an empty string with "No problems to show" text?|
 
-|**ID**| **UC-03****|
+|**ID**| **UC-03**|
 |------------|---------------------|
 |**Title**|Edit existing problem|
 |**Primary Actor**|Patient|
