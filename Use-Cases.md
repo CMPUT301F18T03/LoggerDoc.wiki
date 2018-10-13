@@ -22,16 +22,36 @@
 |6.1.1| The application doesn't create problem. Should it display an error message?|
 |6.1.2| The application should return to 2?|
 
+|**ID**|**UC-02**|
+|----------------------|------------------------------|
+|**Title**|Browse problems|
+|**Primary Actor**|Patient|
+|**Description**|The user wants to view a list of their problems. The view should include the titles, dates and number of records of the problems|
+|**Pre-condition**| There are problems|
+|**Post-condition**| N/A|
+|**Flow:**| |
+|1.| User selects the "Browse Problems" button|
+|2.| List of problems is shown. 
+|**Exceptions**| |
+|2.1| There are no problems shown.|
+|2.2| The applications shows an empty string with "No problems to show" text?|
 
-**ID: UC-02**
-
-Title: Browse problems
-
-Primary Actor: Patient
-
-Description: The user wants to view a list of their problems. The view should include the titles, dates and number of records of the problems. 
-
-**ID: UC-03**
+|**ID**| **UC-03****|
+|------------|---------------------|
+|**Title**|Edit existing problem|
+|**Primary Actor**|Patient|
+|**Description**|User wants to detail of existing problem|
+|**Pre-condition**|A problem must exist|
+|**Post-condition**|The added record must be associated with the selected problem. Care-providers can view the record|
+|**Flow:**| |
+|1.| User selects the problem from the list in "Browse Problems?"|
+|2.|An edit page with the problem details appear|
+|3.|User make a change to the title, start date or description|
+|4.|User selects "Save" button|
+|5.|The application shows the problem in the list from "Browse Problems?"|
+|**Exceptions**| |
+|3.1| User leaves the title, start date or description empty"
+|3.1.1|
 
 Title: Create a profile
 
@@ -68,16 +88,6 @@ Pre-condition: Patient is viewing his/her profile.
 Post-condition: Patient's profile is updated with the new contact information. 
 
 **ID: UC-06**
-
-Title: Add record to existing problem
-
-Primary Actor: Patient
-
-Description: Patients wants to add a photo, location and/or comment to existing problem. 
-
-Pre-condition: Actor must have selected the problem for viewing. 
-
-Post-condition: The added record must be associated with the selected problem. Care-providers can view the record.
 
 **ID: UC-07**
 
