@@ -101,20 +101,22 @@
 |5.1| One of the fields (user ID, email address or phone number is blank|
 |5.1.2|Field is highlighted in red and the profile is not created|
 
-
-
-Post-condition: The user id is unique and is at least eight characters.
-
-
-Title: Edit Contact Information
-
-Primary Actor: Patient
-
-Description: The patient needs to edit his/her contact information in his/her profile. 
-
-Pre-condition: Patient is viewing his/her profile. 
-
-Post-condition: Patient's profile is updated with the new contact information. 
+|**ID**|**UC-07**|
+|-------------------|----------------------|
+|**Title**|Edit Contact Information|
+|**Primary Actor**|Patient|
+|**Description**|The patient needs to edit his/her contact information in his/her profile| 
+|**Pre-condition**|Patient is viewing his/her profile|
+|**Post-condition**|Patient's profile is updated with the new contact information|
+|**Flow**||
+|1.|User selects the "Edit Profile" button|
+|2.|User is taken to an Edit Profile screen|
+|3.|User is changes either the email address or phone number|
+|4.|User selects the "Save Profile" button|
+|5.|The contact information is updated and saved|
+|**Exceptions**||
+|4.1|One of the fields (user ID, email address or phone number is blank|
+|4.1.2|The empty field is highlighted in red and the profile is not saved|
 
 **ID: UC-07**
 
