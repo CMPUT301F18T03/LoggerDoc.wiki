@@ -118,7 +118,7 @@
 |4.1|One of the fields (user ID, email address or phone number is blank|
 |4.1.2|The empty field is highlighted in red and the profile is not saved|
 
-|**ID**|**UC-07**|
+|**ID**|**UC-08**|
 |-------------|-------------|
 |**Title**|View profile|
 |**Primary Actor**|Care provider or Patient|
@@ -129,7 +129,7 @@
 |2.|User is taken to a page which shows the contact information (email address and phone number) of the user ID. 
 |3.|User selects "Back" button. 
 
-|**ID**|**UC-08**|
+|**ID**|**UC-09**|
 |-------------|-------------|
 |**Title**|View patients|
 |**Primary Actor**|Care provider|
@@ -143,7 +143,7 @@
 |2.1| There are no patients to show|
 |2.2| The applications shows an empty string with "No patients to show" text|
 
-|**ID**|**UC-09**|
+|**ID**|**UC-10**|
 |-------------|-------------|
 |**Title**|Add patients|
 |**Primary Actor**|Care provider|
@@ -158,7 +158,7 @@
 |2.1| The user ID inputted is invalid|
 |2.1.2| The application shows an error message. It then returns to 1.|
 
-|**ID**|**UC-10**|
+|**ID**|**UC-11**|
 |-------------|-------------|
 |**Title**|Browse problems of a patient|
 |**Primary Actor**|Care provider|
@@ -169,7 +169,7 @@
 |1.|User selects a patient|
 |2.|List of the select patient's problems is shown|
 
-|**ID**|**UC-11**|
+|**ID**|**UC-12**|
 |-------------|-------------|
 |**Title**|Add comments to problem|
 |**Primary Actor**|Care Provider|
@@ -189,43 +189,25 @@
 |5.1.2.1|If the user selects yes, then go to 6.| 
 |5.1.2.2|If the user selects no, then go to 4. 
 
-|**ID**|**UC-12**|
-Title: Add a photograph to a record
-
-Primary Actor: Patient
-
-Description: The patient needs to add a photograph to a record for a problem. 
-
-Pre-condition: The patient is viewing the problem (or record?). 
-
-Post-condition: The photograph is added to the record, and is available for viewing by the care provider and patient. 
-
-Main Success:
-
-1. User selects to attach a picture. 
-
-2. Displays choice of taking photo or gallery
-
-3. Chooses photo
-
-4. Check size of the photo
-
-5. Add photo to the record. 
-
-**ID: UC-11**
-
-Title: Check photo size
-
-Primary Actor: System Administrator
-
-Description: No photos attached can be larger than 65536 bytes in size.
-
-Pre-condition: The patient has selected a photo to add. 
-
-Post-condition: The photograph is accepted if it is less than 65536 bytes in size. Otherwise, it is rejected. 
-
-Main Success:
-
-1. User selects photo to attach to record. 
-
-2. 
+|**ID**|**UC-13**|
+|**Title**|Add a photograph to a record|
+|**Primary Actor**|Patient, System Adminstrator|
+|**Description**|User would like to add a photograph to a record for a problem|
+|**Pre-condition**|The patient is viewing the problem (or record?)
+|**Post-condition**|The photograph is added to the record, and is available for viewing by the care provider and patient|
+|**Flow:**| |
+|1.|User selects to attach a picture|
+|2.|System checks if the maximum number of photographs as already been uploaded|
+|3.|Displays choice of taking photo or gallery|
+|4.|User chooses photo|
+|5.|System checks the size of the photo|
+|6.|User adds the photo to the record|
+|**Exception:**||
+|2.1| The maximum number of photographs has already been uploaded. 
+|2.1.2|Application shows error message|
+|3.1| The user chooses to take a photo
+|3.1.2| The camera opens and the user takes a picture
+|3.2| The user chooses gallery
+|3.2.2| The gallery opens.
+|5.1| The photo exceeds 65536 bytes in size.
+|5.1.2|Application shows an error message. Return to 3.
