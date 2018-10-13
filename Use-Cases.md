@@ -1,5 +1,5 @@
 
-|**ID:**       |**UC-01**|
+|**ID**       |**UC-01**|
 |--------------|---------------------------------------|
 |**Title**       |Add a problem|
 |**Primary Actor**|Patient      |
@@ -118,27 +118,37 @@
 |4.1|One of the fields (user ID, email address or phone number is blank|
 |4.1.2|The empty field is highlighted in red and the profile is not saved|
 
-**ID: UC-07**
+|**ID**|**UC-07**|
+|-------------|-------------|
+|**Title**|View profile|
+|**Primary Actor**|Care provider or Patient|
+|**Pre-condition**|A user ID must be shown|
+|**Post-condition**|The user is taken back to the previous page|
+|**Flow:**| |
+|1.|User clicks on the shown user ID
+|2.|User is taken to a page which shows the contact information (email address and phone number) of the user ID. 
+|3.|User selects "Back" button. 
 
-Title: View patients
+|**ID**|**UC-08**|
+|-------------|-------------|
+|**Title**|View patients|
+|**Primary Actor**|Care provider|
+|**Description**|The care provider wants to view a list of his/her assigned patients|
+|**Pre-condition**|User has assigned patients|
+|**Post-condition**|N/A|
+|**Flow:**| |
+|1.|User selects "View Assigned Patients" button?|
+|2.|List of assigned patients is shown|
+|**Exceptions:**||
+|2.1| There are no patients to show|
+|2.2| The applications shows an empty string with "No patients to show" text|
 
-Primary Actor: Care provider
-
-Description: The care provider wants to view a list of his/her assigned patients. 
-
-Pre-condition: The care provider has internet access. 
-
-Post-condition: Care provider views patients that they are assigned to.
-
-**ID: UC-08**
-
+|**ID**|**UC-09**|
 Title: Add patients
 
 Primary Actor: Care provider
 
 Description: The care provider wants to add an assigned patient.
-
-**ID: UC-09**
 
 Title: Add comments to problem
 
