@@ -229,3 +229,39 @@
 |**Exception:**||
 |2.1| There are no pictures in the gallery
 |2.1.2|The application shows error message saying there are no pictures to view|
+
+|**ID**|**UC-10.01.01**|
+|-------------|-------------|
+|**Title**|Add Geo Location on map of a record|
+|**Primary Actor**|Patient, Care Provider|
+|**Description**|Patient will be able to pick a location on the map and add it to their record|
+|**Pre-condition**|The patient is viewing the problem (or record?)
+|**Post-condition**|Adds Geo Location on map and returns user to the problem/record screen|
+|**Flow:**| |
+|1.|The user navigates to specific problem|
+|2.|The user clicks on the add Geo Location button|
+|3.|Map opens up|
+|4.|User can place a pin on the map of where they recorded the problem|
+|5.|User can save selection and exit the map to return to the problem/record screen|
+|**Exception:**||
+|2.1| User already has picked a location for the record |
+|2.1.2| Alert user and ask if they want to overwrite previous Geo Location with new location|
+
+|**ID**|**UC-10.03.01**|
+|-------------|-------------|
+|**Title**|View map of all records|
+|**Primary Actor**|Patient, Care Provider|
+|**Description**|Allows user to be able to view a map of all the records with locations |
+|**Pre-condition**| The patient or care provider is on the patients profile
+|**Post-condition**| User can see all locations on a map of the patients records|
+|**Flow:**| |
+|1.|User clicks on map icon from users profile|
+|2.|Map opens up and displays pins that user has placed|
+|3.|User can exit from map and be taken back to the patients profile|
+|**Exception:**||
+|2.1| User has no internet |
+|2.1.2| Alerts the user they cannot connect to the internet to display patients Geo Locations|
+|3.1| Patient does not have any Geo Locations for any records |
+|3.1.1| Alerts user that there are no Geo Locations to display |
+
+
