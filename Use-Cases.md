@@ -65,7 +65,7 @@
 |**Pre-condition**|The user has selected the problem for viewing|
 |**Post-condition**|The problem is no longer shown in the "Browse Problems" page|
 |**Flow:**| |
-|1.| The user selects the "Delete" button.
+|1.| The user selects the "Delete" button
 |2.| The user is taken back to the "Browse Problems" page and the deleted problem is no longer there|
 
 |**ID**|**UC-05**|
@@ -92,13 +92,13 @@
 |3.|User inputs an email address|
 |4.|User inputs a phone number|
 |5.|User clicks "Create profile" button|
-|6.|User can log in to the application with their unique user ID.|
+|6.|User can log in to the application with their unique user ID|
 |**Exceptions:**||
 |1.1| User inputs a user ID that is shorter than 8 characters|
 |1.1.2| The applications shows an error message and returns to 1|
 |2.1| The user ID is taken. 
 |2.1.2|The application shows an error message and returns to 1|
-|5.1| One of the fields (user ID, email address or phone number is blank|
+|5.1| One of the fields (user ID, email address or phone number) is blank|
 |5.1.2|Field is highlighted in red and the profile is not created|
 
 |**ID**|**UC-07**|
@@ -115,7 +115,7 @@
 |4.|User selects the "Save Profile" button|
 |5.|The contact information is updated and saved|
 |**Exceptions**||
-|4.1|One of the fields (user ID, email address or phone number is blank|
+|4.1|One of the fields (user ID, email address or phone number) is blank|
 |4.1.2|The empty field is highlighted in red and the profile is not saved|
 
 |**ID**|**UC-08**|
@@ -217,15 +217,15 @@
 |-------------|-------------|
 |**Title**|Slideshow mode of photo records for a problem|
 |**Primary Actor**|Patient, Care Provider|
-|**Description**|Slideshow mode for photos where the user can browse photos by clicking on screen and 'animate changes'|
+|**Description**|Slideshow mode for photos where the user can browse photos by clicking on the screen and 'animate changes'|
 |**Pre-condition**|The patient is viewing the problem (or record?)
 |**Post-condition**|Returns user to the problem/record screen|
 |**Flow:**| |
-|1.|User selects slideshow button|
-|2.|System checks if there are any photos to display|
-|3.|Displays first photo in gallery|
-|4.|User clicks screen and skips to next picture, repeating until no more pictures left to view|
-|5.|Returns user to problem screen once user reaches end of pictures|
+|1.|The user selects the slideshow button|
+|2.|The system checks if there are any photos to display|
+|3.|The application displays the first photo in the gallery|
+|4.|The user clicks the screen and skips to the next picture. This step repeats until all of the pictures in the gallery have been viewed|
+|5.|The application returns user to problem screen once all of the pictures in the gallery have been viewed|
 |**Exception:**||
-|2.1| There are no pictures in the gallery.
-|2.1.2|Application shows error message saying there are no pictures to view|
+|2.1| There are no pictures in the gallery
+|2.1.2|The application shows error message saying there are no pictures to view|
