@@ -212,3 +212,20 @@
 |3.2.2| The gallery opens.
 |5.1| The photo exceeds 65536 bytes in size.
 |5.1.2|Application shows an error message. Return to 3.
+
+|**ID**|**UC-02.10.01**|
+|-------------|-------------|
+|**Title**|Slideshow mode of photo records for a problem|
+|**Primary Actor**|Patient, Care Provider|
+|**Description**|Slideshow mode for photos where the user can browse photos by clicking on screen and 'animate changes'|
+|**Pre-condition**|The patient is viewing the problem (or record?)
+|**Post-condition**|Returns user to the problem/record screen|
+|**Flow:**| |
+|1.|User selects slideshow button|
+|2.|System checks if there are any photos to display|
+|3.|Displays first photo in gallery|
+|4.|User clicks screen and skips to next picture, repeating until no more pictures left to view|
+|5.|Returns user to problem screen once user reaches end of pictures|
+|**Exception:**||
+|2.1| There are no pictures in the gallery.
+|2.1.2|Application shows error message saying there are no pictures to view|
