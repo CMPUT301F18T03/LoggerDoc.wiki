@@ -190,6 +190,7 @@
 |5.1.2.2|If the user selects no, then go to 4. 
 
 |**ID**|**UC-13**|
+|-------------|-------------|
 |**Title**|Add a photograph to a record|
 |**Primary Actor**|Patient, System Adminstrator|
 |**Description**|User would like to add a photograph to a record for a problem|
