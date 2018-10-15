@@ -8,15 +8,23 @@ Listed problems can be viewed by pressing the problem. On a press, the problem v
 
 ## **User View Problem page ui:**
 
-<img src="https://i.imgur.com/qp77lNp.png" width="250" height="500">
+<img src="https://i.imgur.com/qp77lNp.png" width="250" height="500"> <img src="https://i.imgur.com/ctlxPEY.png" width="250" height="500">
 
-The edit problem button allows the user to edit the name, date and description fields. Records are stored in a list and each record can be viewed by pressing on that record in the list. New records can be added by selecting the new record button.
+The edit problem button allows the user to edit the name, date and description fields. Records are stored in a list and each record can be viewed by pressing on that record in the list. New records can be added by selecting the new record button. If the page is scrolled down, the doctors comments can be viewed. 
 
 ## **User edit Problem page ui:**
 
 <img src="https://i.imgur.com/eXminWX.png" width="250" height="500">
 
 Text views are editable, each text view is saved if changes are accepted and any changes are discarded if changes are cancelled
+
+## **View Record ui:**
+
+<img src="https://i.imgur.com/HBGbRiy.png" width="250" height="500"> <img src="https://i.imgur.com/STx7vjp.png" width="250" height="500">
+
+Records can contain an image, comment, doctor comment, body location and geo-location, but none of these are mandatory? Each of the listed information earlier can be added using a button similar to the add geo-location button shown in the drawing if they are missing. Picture on left shows the view scrolled up, and picture on right shows the view after scrolling down. Credits to Pablo Picasso (1881 - 1973) for the human shaped art. 
+
+
 
 
 
