@@ -213,7 +213,7 @@
 |5.1| The photo exceeds 65536 bytes in size.
 |5.1.2|Application shows an error message. Return to 3.
 
-|**ID**|**UC-02.10.01**|
+|**ID**|**UC-14**|
 |-------------|-------------|
 |**Title**|Slideshow mode of photo records for a problem|
 |**Primary Actor**|Patient, Care Provider|
@@ -230,7 +230,7 @@
 |2.1| There are no pictures in the gallery
 |2.1.2|The application shows error message saying there are no pictures to view|
 
-|**ID**|**UC-10.01.01**|
+|**ID**|**UC-15**|
 |-------------|-------------|
 |**Title**|Add Geo Location on map of a record|
 |**Primary Actor**|Patient, Care Provider|
@@ -247,7 +247,7 @@
 |2.1| User already has picked a location for the record |
 |2.1.2| Alert user and ask if they want to overwrite previous Geo Location with new location|
 
-|**ID**|**UC-10.03.01**|
+|**ID**|**UC-16**|
 |-------------|-------------|
 |**Title**|View map of all records|
 |**Primary Actor**|Patient, Care Provider|
