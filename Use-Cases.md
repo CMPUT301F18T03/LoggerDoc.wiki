@@ -296,4 +296,58 @@
 |**Exceptions:**||
 |4.1| All the fields are empty.
 |4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the user. 
+|**Related Requirements**| US 04.01.01, US 04.02.01, US 04.03.01|
 
+|**ID**|**UC-17**|
+|-------------|-------------|
+|**Title**|Search For Problems of a Patient|
+|**Primary Actor**|Caregiver|
+|**Description**|User would like to search the patient's problems using a set of specified keywords|
+|**Pre-condition**|User is browsing the patient's problems|
+|**Post-condition**|Problems that match the set of specified keywords appear|
+|**Flow:**||
+|1.| User presses the "Search" button on "Browse Problems" page.|
+|2.| A search alert box appears|
+|3.| User enters keywords into one or more of the three fields ("Problem Keyword", "Geolocation Keyword", "BodyPart Keyword")|
+|4.| User presses "Search" button which exists the alert dialog box|
+|5.| The "Browse Problems" page shows the results of the search.|
+|**Exceptions:**||
+|4.1| All the fields are empty.
+|4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the patient.| 
+|**Related Requirements**| US 04.01.01, US 04.02.01, US 04.03.01|
+
+|**ID**|**UC-18**|
+|-------------|-------------|
+|**Title**|Search For Records|
+|**Primary Actor**|Patient|
+|**Description**|User would like to search the records of a specific problem using a set of specified keywords|
+|**Pre-condition**|User is browsing the records of a problem|
+|**Post-condition**|Records that match the set of specified keywords appear|
+|**Flow:**||
+|1.| User presses the "Search" button on "Problems" page.|
+|2.| A search alert box appears|
+|3.| User enters keywords into one or more of the three fields ("Record Keyword", "Geolocation Keyword", "BodyPart Keyword")|
+|4.| User presses "Search" button which exists the alert dialog box|
+|5.| The "Problem" page shows the results of the search.|
+|**Exceptions:**||
+|4.1| All the fields are empty.
+|4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the user. 
+|**Related Requirements**| US 04.01.01, US 04.02.01, US 04.03.01|
+
+|**ID**|**UC-19**|
+|-------------|-------------|
+|**Title**|Search For Records of a Patient|
+|**Primary Actor**|Caregiver|
+|**Description**|User would like to search the records of a specific problem for a patient using a set of specified keywords|
+|**Pre-condition**|User is browsing the records of a problem for a patient|
+|**Post-condition**|Records that match the set of specified keywords appear|
+|**Flow:**||
+|1.| User presses the "Search" button on "Problems" page.|
+|2.| A search alert box appears|
+|3.| User enters keywords into one or more of the three fields ("Record Keyword", "Geolocation Keyword", "BodyPart Keyword")|
+|4.| User presses "Search" button which exists the alert dialog box|
+|5.| The "Problem" page shows the results of the search.|
+|**Exceptions:**||
+|4.1| All the fields are empty.
+|4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the user. 
+|**Related Requirements**| US 04.01.01, US 04.02.01, US 04.03.01|
