@@ -279,3 +279,13 @@
 |3.1| Patient does not have any Geo Locations for any records |
 |3.1.1| Alerts user that there are no Geo Locations to display |
 |**Related Requirements**|US 02.03.01, US 10.01.01, US 10.02.01,US 10.03.01|
+
+|**ID**|**UC-16**|
+|-------------|-------------|
+|**Title**|Search For Problems/Records|
+|**Primary Actor**|Patient|
+|**Description**|User would like to search his/her problems using a set of specified keywords|
+|**Pre-condition**|User is browsing his/her problems|
+|**Post-condition**|Problems that match the set of specified keywords appear|
+|**Flow:**||
+|1.| 
