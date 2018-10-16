@@ -21,6 +21,7 @@
 |6.1| User leaves the title, start date and description empty|
 |6.1.1| The application doesn't create problem. Should it display an error message?|
 |6.1.2| The application should return to 2?|
+|**Related Requirements**| US 01.01.01, US 01.01.02, US 01.01.03|
 
 |**ID**|**UC-02**|
 |----------------------|------------------------------|
@@ -35,6 +36,7 @@
 |**Exceptions**| |
 |2.1| There are no problems shown.|
 |2.2| The applications shows an empty string with "No problems to show" text?|
+|**Related Requirements**| US 01.02.01|
 
 |**ID**| **UC-03**|
 |------------|---------------------|
@@ -56,6 +58,7 @@
 |3.2.1|Application shows an error message and restricts the user input|
 |3.3|User edits the description and the input is more than 300 characters|
 |3.3.1|Application shows an error message and restricts the user input|
+|**Related Requirements**|US 01.03.01, US 01.01.02, US 01.01.03, US 01.02.01,US 01.01.01|
 
 |**ID**|**UC-04**|
 |----------|-----------------|
@@ -67,6 +70,7 @@
 |**Flow:**| |
 |1.| The user selects the "Delete" button
 |2.| The user is taken back to the "Browse Problems" page and the deleted problem is no longer there|
+|**Related Requirements**|US 01.04.01, US 01.02.01, US 01.03.01|
 
 |**ID**|**UC-05**|
 |-----------------|----------------|
@@ -78,6 +82,7 @@
 |**Flow:**||
 |1.| The user selects the "Add a record" button"|
 |2.| The user|
+|**Related Requirements**|US 01.05.01|
 
 |**ID**|**UC-06**|
 |-------------------|----------------------|
@@ -100,6 +105,7 @@
 |2.1.2|The application shows an error message and returns to 1|
 |5.1| One of the fields (user ID, email address or phone number) is blank|
 |5.1.2|Field is highlighted in red and the profile is not created|
+|**Related Requirements**|US 03.01.01, US 03.01.02, US 03.01.03|
 
 |**ID**|**UC-07**|
 |-------------------|----------------------|
@@ -117,6 +123,7 @@
 |**Exceptions**||
 |4.1|One of the fields (user ID, email address or phone number) is blank|
 |4.1.2|The empty field is highlighted in red and the profile is not saved|
+|**Related Requirements**|US 03.01.01, US 03.01.02, US 03.01.03, US 03.02.01|
 
 |**ID**|**UC-08**|
 |-------------|-------------|
@@ -127,7 +134,8 @@
 |**Flow:**| |
 |1.|User clicks on the shown user ID
 |2.|User is taken to a page which shows the contact information (email address and phone number) of the user ID. 
-|3.|User selects "Back" button. 
+|3.|User selects "Back" button.
+|**Related Requirements**|US 03.03.01|
 
 |**ID**|**UC-09**|
 |-------------|-------------|
@@ -142,6 +150,7 @@
 |**Exceptions:**||
 |2.1| There are no patients to show|
 |2.2| The applications shows an empty string with "No patients to show" text|
+|**Related Requirements**|US 06.01.01|
 
 |**ID**|**UC-10**|
 |-------------|-------------|
@@ -157,6 +166,7 @@
 |**Exception:**||
 |2.1| The user ID inputted is invalid|
 |2.1.2| The application shows an error message. It then returns to 1.|
+|**Related Requirements**|US 06.01.01, US 07.01.01|
 
 |**ID**|**UC-11**|
 |-------------|-------------|
@@ -168,6 +178,7 @@
 |**Flow:**| |
 |1.|User selects a patient|
 |2.|List of the select patient's problems is shown|
+|**Related Requirements**|US 06.01.01, US 07.01.01|
 
 |**ID**|**UC-12**|
 |-------------|-------------|
@@ -187,7 +198,8 @@
 |5.1|The comment field is empty.
 |5.1.2|The application asks if the user is sure they want to save an empty comment?|
 |5.1.2.1|If the user selects yes, then go to 6.| 
-|5.1.2.2|If the user selects no, then go to 4. 
+|5.1.2.2|If the user selects no, then go to 4.|
+|**Related Requirements**|US 06.01.01, US 07.01.01, US 07.01.01|
 
 |**ID**|**UC-13**|
 |-------------|-------------|
@@ -212,6 +224,7 @@
 |3.2.2| The gallery opens.
 |5.1| The photo exceeds 65536 bytes in size.
 |5.1.2|Application shows an error message. Return to 3.
+|**Related Requirements**|US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01|
 
 |**ID**|**UC-14**|
 |-------------|-------------|
@@ -229,6 +242,7 @@
 |**Exception:**||
 |2.1| There are no pictures in the gallery
 |2.1.2|The application shows error message saying there are no pictures to view|
+|**Related Requirements**|US 02.10.01|
 
 |**ID**|**UC-15**|
 |-------------|-------------|
@@ -246,6 +260,7 @@
 |**Exception:**||
 |2.1| User already has picked a location for the record |
 |2.1.2| Alert user and ask if they want to overwrite previous Geo Location with new location|
+|**Related Requirements**|US 02.03.01, US 10.01.01, US 10.02.01|
 
 |**ID**|**UC-16**|
 |-------------|-------------|
@@ -263,5 +278,4 @@
 |2.1.2| Alerts the user they cannot connect to the internet to display patients Geo Locations|
 |3.1| Patient does not have any Geo Locations for any records |
 |3.1.1| Alerts user that there are no Geo Locations to display |
-
-
+|**Related Requirements**|US 02.03.01, US 10.01.01, US 10.02.01,US 10.03.01|
