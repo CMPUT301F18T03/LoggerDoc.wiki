@@ -282,10 +282,18 @@
 
 |**ID**|**UC-16**|
 |-------------|-------------|
-|**Title**|Search For Problems/Records|
+|**Title**|Search For Problems|
 |**Primary Actor**|Patient|
 |**Description**|User would like to search his/her problems using a set of specified keywords|
 |**Pre-condition**|User is browsing his/her problems|
 |**Post-condition**|Problems that match the set of specified keywords appear|
 |**Flow:**||
-|1.| 
+|1.| User presses the "Search" button on "Browse Problems" page.|
+|2.| A search alert box appears|
+|3.| User enters keywords into one or more of the three fields ("Problem Keyword", "Geolocation Keyword", "BodyPart Keyword")|
+|4.| User presses "Search" button which exists the alert dialog box|
+|5.| The "Browse Problems" page shows the results of the search.|
+|**Exceptions:**||
+|4.1| All the fields are empty.
+|4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the user. 
+
