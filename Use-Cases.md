@@ -4,6 +4,7 @@
 |**Use Case Name**       |Add a problem|
 |**Participating Actors**|Patient      |
 |**Goal**  |The user wants to add a new problem|
+|**Trigger**| User presses the "+" button|
 |**Pre-condition**| Patient must have a login         |
 |**Post-condition**| Patient can view, edit, and delete the problem when viewing the problem. The patient can also add records to the problem when viewing the problem|
 |**Basic Flow**:| |
@@ -28,6 +29,7 @@
 |**Use Case Name**|Browse problems|
 |**Participating Actors**|Patient|
 |**Goal**|The user wants to view a list of their problems. The view should include the titles, dates and number of records of the problems|
+|**Trigger**| User presses the "Browse Problems" button|
 |**Pre-condition**| There are problems|
 |**Post-condition**| N/A|
 |**Basic Flow:**| |
@@ -43,6 +45,7 @@
 |**Use Case Name**|Edit existing problem|
 |**Participating Actors**|Patient|
 |**Goal**|User wants to detail of existing problem|
+|**Trigger**| User presses the problem they want to view details about|
 |**Pre-condition**|A problem must exist|
 |**Post-condition**|The added record must be associated with the selected problem. Care-providers can view the record|
 |**Basic Flow:**| |
@@ -65,6 +68,7 @@
 |**Use Case Name**|Delete a problem|
 |**Participating Actors**|Patient|
 |**Goal**|The user wants to delete a problem|
+|**Trigger**| User presses the "Delete" button|
 |**Pre-condition**|The user has selected the problem for viewing|
 |**Post-condition**|The problem is no longer shown in the "Browse Problems" page|
 |**Basic Flow:**| |
@@ -77,6 +81,7 @@
 |**Use Case Name**|Add a record to a problem|
 |**Participating Actors**|Patient|
 |**Goal**|The user would like to add a photograph, location or comment to an existing problem|
+|**Trigger**| User presses the "Add a record" button|
 |**Pre-condition**|The user has selected a problem for viewing|
 |**Post-condition|The added record is saved and associated with the selected problem|
 |**Basic Flow:**||
@@ -89,10 +94,11 @@
 |**Use Case Name**|Create a profile|
 |**Participating Actors**|Patient|
 |**Goal**|The patient needs to create a profile with a unique user and contact information| 
+|**Trigger**| User presses the "Create Account" button|
 |**Pre-condition**|Patient must be able to open the application|
 |**Post-condition**|Patient can create problems, edit and add records using the specified user id|
 |**Basic Flow:**||
-|1.|User creates a user ID|
+|1.|User inputs a user ID|
 |2.|Application checks if the user ID is taken|
 |3.|User inputs an email address|
 |4.|User inputs a phone number|
@@ -112,6 +118,7 @@
 |**Use Case Name**|Edit Contact Information|
 |**Participating Actors**|Patient|
 |**Goal**|The patient needs to edit his/her contact information in his/her profile| 
+|**Trigger**| User presses the "Edit Profile" button|
 |**Pre-condition**|Patient is viewing his/her profile|
 |**Post-condition**|Patient's profile is updated with the new contact information|
 |**Basic Flow:**||
@@ -130,7 +137,7 @@
 |**Use Case Name**|View profile|
 |**Participating Actors**|Care provider or Patient|
 |**Goal**| User would like to view a profile|
-|**Pre-condition**|A user ID must be shown|
+|**Trigger**| User presses on a displayed user id|
 |**Post-condition**|The user is taken back to the previous page|
 |**Basic Flow:**| |
 |1.|User clicks on the shown user ID
@@ -143,10 +150,11 @@
 |**Use Case Name**|View patients|
 |**Participating Actors**|Care provider|
 |**Goal**|The care provider wants to view a list of his/her assigned patients|
+|**Trigger**| User presses the "View Assigned Patients" button|
 |**Pre-condition**|User has assigned patients|
 |**Post-condition**|N/A|
 |**Basic Flow:**| |
-|1.|User selects "View Assigned Patients" button?|
+|1.|User selects "View Assigned Patients" button|
 |2.|List of assigned patients is shown|
 |**Exceptions:**||
 |2.1| There are no patients to show|
@@ -158,7 +166,8 @@
 |**Use Case Name**|Add patients|
 |**Participating Actors**|Care provider|
 |**Goal**| The care provider wants to add an assigned patient|
-|**Pre-condition**|User select the "+ patients" button|
+|**Trigger**| User presses the "+" button|
+|**Pre-condition**|User has the patient's userid|
 |**Post-condition**|User can browse the patients problems and add comments to the problem|
 |**Basic Flow:**| |
 |1.| User inputs the user ID of the patient|
@@ -174,6 +183,7 @@
 |**Use Case Name**|Browse problems of a patient|
 |**Participating Actors**|Care provider|
 |**Goal**|The care provider would like to look at the problems of the specified patient|
+|**Trigger**| User presses on one of the listed patients|
 |**Pre-condition**|User must be looking at the list of assigned patients|
 |**Post-condition**|N/A|
 |**Basic Flow:**| |
@@ -186,6 +196,7 @@
 |**Use Case Name**|Add comments to problem|
 |**Participating Actors**|Care Provider|
 |**Goal**|The care provider wants to add a comment to a patient's problem|
+|**Trigger**| User presses the on one of the listed problems|
 |**Pre-condition**|User is viewing a patient|
 |**Post-condition**|The comment is associated with the patient's problem. The patient should be able to view the comment when viewing the problem|
 |**Basic Flow:**| |
@@ -205,8 +216,9 @@
 |**ID**|**UC-13**|
 |-------------|-------------|
 |**Use Case Name**|Add a photograph to a record|
-|**Goal**|Patient, System Adminstrator|
-|**Description**|User would like to add a photograph to a record for a problem|
+|**Participating Actors**|Patient, System Administrator|
+|**Trigger**| User presses the "Add photograph" button|
+|**Goal**|User would like to add a photograph to a record for a problem|
 |**Pre-condition**|The patient is viewing the problem (or record?)
 |**Post-condition**|The photograph is added to the record, and is available for viewing by the care provider and patient|
 |**Basic Flow:**| |
@@ -232,6 +244,7 @@
 |**Use Case Name**|Slideshow mode of photo records for a problem|
 |**Participating Actors**|Patient, Care Provider|
 |**Goal**|Slideshow mode for photos where the user can browse photos by clicking on the screen and 'animate changes'|
+|**Trigger**|User presses "Slideshow" button|
 |**Pre-condition**|The patient is viewing the problem (or record?)
 |**Post-condition**|Returns user to the problem/record screen|
 |**Basic Flow:**| |
@@ -250,6 +263,7 @@
 |**Use Case Name**|Add Geo Location on map of a record|
 |**Participating Actors**|Patient, Care Provider|
 |**Goal**|Patient will be able to pick a location on the map and add it to their record|
+|**Trigger**|User presses "Add Geolocation" button|
 |**Pre-condition**|The patient is viewing the problem (or record?)
 |**Post-condition**|Adds Geo Location on map and returns user to the problem/record screen|
 |**Basic Flow:**| |
@@ -268,6 +282,7 @@
 |**Use Case Name**|View map of all records|
 |**Participating Actors**|Patient, Care Provider|
 |**Goal**|Allows user to be able to view a map of all the records with locations |
+|**Trigger**|User presses the map icon|
 |**Pre-condition**| The patient or care provider is on the patients profile
 |**Post-condition**| User can see all locations on a map of the patients records|
 |**Basic Flow:**| |
@@ -286,6 +301,7 @@
 |**Use Case Name**|Search For Problems|
 |**Participating Actors**|Patient|
 |**Goal**|User would like to search his/her problems using a set of specified keywords|
+|**Trigger**|User presses "Search" button|
 |**Pre-condition**|User is browsing his/her problems|
 |**Post-condition**|Problems that match the set of specified keywords appear|
 |**Basic Flow:**||
@@ -304,6 +320,7 @@
 |**Use Case Name**|Search For Problems of a Patient|
 |**Participating Actors**|Caregiver|
 |**Goal**|User would like to search the patient's problems using a set of specified keywords|
+|**Trigger**|User presses "Search" button|
 |**Pre-condition**|User is browsing the patient's problems|
 |**Post-condition**|Problems that match the set of specified keywords appear|
 |**Basic Flow:**||
@@ -322,6 +339,7 @@
 |**Title**|Search For Records|
 |**Participating Actors**|Patient|
 |**Goal**|User would like to search the records of a specific problem using a set of specified keywords|
+|**Trigger**|User presses "Search" button|
 |**Pre-condition**|User is browsing the records of a problem|
 |**Post-condition**|Records that match the set of specified keywords appear|
 |**Basic Flow:**||
@@ -340,6 +358,7 @@
 |**Title**|Search For Records of a Patient|
 |**Participating Actors**|Caregiver|
 |**Goal**|User would like to search the records of a specific problem for a patient using a set of specified keywords|
+|**Trigger**|User presses "Search" button|
 |**Pre-condition**|User is browsing the records of a problem for a patient|
 |**Post-condition**|Records that match the set of specified keywords appear|
 |**Basic Flow:**||
