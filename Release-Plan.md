@@ -31,4 +31,5 @@ These are Use Cases that are not as important to the core functionality of the a
 |**UC-14 (Slideshow mode for photos)** | TBD           |
 |**UC-15 (Add GeoLocation on map for a record)** | TBD |
 |**UC-16 (View map of all records)** | TBD |
+|**Wow factor**   | TBD |
 
