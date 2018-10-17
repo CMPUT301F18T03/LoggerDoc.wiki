@@ -280,7 +280,7 @@
 |3.1.1| Alerts user that there are no Geo Locations to display |
 |**Related Requirements**|US 02.03.01, US 10.01.01, US 10.02.01,US 10.03.01|
 
-|**ID**|**UC-16**|
+|**ID**|**UC-17**|
 |-------------|-------------|
 |**Title**|Search For Problems|
 |**Primary Actor**|Patient|
@@ -298,7 +298,7 @@
 |4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the user. 
 |**Related Requirements**| US 04.01.01, US 04.02.01, US 04.03.01|
 
-|**ID**|**UC-17**|
+|**ID**|**UC-18**|
 |-------------|-------------|
 |**Title**|Search For Problems of a Patient|
 |**Primary Actor**|Caregiver|
@@ -316,7 +316,7 @@
 |4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the patient.| 
 |**Related Requirements**| US 04.01.01, US 04.02.01, US 04.03.01|
 
-|**ID**|**UC-18**|
+|**ID**|**UC-19**|
 |-------------|-------------|
 |**Title**|Search For Records|
 |**Primary Actor**|Patient|
@@ -334,7 +334,7 @@
 |4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the user. 
 |**Related Requirements**| US 04.01.01, US 04.02.01, US 04.03.01|
 
-|**ID**|**UC-19**|
+|**ID**|**UC-20**|
 |-------------|-------------|
 |**Title**|Search For Records of a Patient|
 |**Primary Actor**|Caregiver|
