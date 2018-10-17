@@ -17,4 +17,4 @@
 
 
 # License
- LoggerDoc is licensed under the [GNU General Public License v3.0](https://github.com/CMPUT301F18T03/LoggerDoc/blob/master/LICENSE)
+ LoggerDoc is licensed under the [Apache 2.0](https://github.com/CMPUT301F18T03/LoggerDoc/blob/master/LICENSE)
