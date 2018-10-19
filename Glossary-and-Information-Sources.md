@@ -11,6 +11,8 @@
 |**Geo-Location** | A specific place on a map a user can select where the problem occurred |
 |**Map**          | Graphical representation of world where user can pick Geo-Location |
 |**Search**      | User is able to look up problems by keywords and find problems that contain keywords, that are near a geo-location or that are near a body location |
+|**Body Location** | Where on the body is the picture showing (front/back, arm/leg) |
+
 
 
 
