@@ -83,7 +83,7 @@
 |**Goal**|The user would like to add a photograph, location or comment to an existing problem|
 |**Trigger**| User presses the "Add a record" button|
 |**Pre-condition**|The user has selected a problem for viewing|
-|**Post-condition|The added record is saved and associated with the selected problem|
+|**Post-condition**|The added record is saved and associated with the selected problem|
 |**Basic Flow:**||
 |1.| The user selects the "Add a record" button"|
 |2.| The user|
@@ -371,3 +371,22 @@
 |4.1| All the fields are empty.
 |4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the user. 
 |**Related Artifacts:**| US 04.01.01, US 04.02.01, US 04.03.01|
+
+|**ID**|**UC-21**|
+|-------------|-------------|
+|**Title**|Upload a Body Location Photograph|
+|**Participating Actors**|Patient|
+|**Goal**|User would like to upload a body location photograph|
+|**Trigger**|User presses "Upload Body Location Photograph" link/button|
+|**Pre-condition**|User is looking at his/her profile page|
+|**Post-condition**|User has successfully uploaded a body location photograph to his/her profile|
+|**Basic Flow:**||
+|1.| User presses the "Upload Body Location Photograph|
+|2.| System presents the user with two options: "Choose from Gallery" or "Take a New Picture"|
+|3.| User chooses an option|
+|4.| System presents the user with two options: "Is it a front body photograph" or "back body photograph"|
+|5.| User chooses an option|
+|6.| System uploads the photograph to the user's profile|
+|7.| User can clearly see the newly uploaded body location photograph|
+|**Exceptions**||
+|
