@@ -1,3 +1,18 @@
+## **User Home Page ui**
+
+<img src="https://i.imgur.com/iybt5ZB.png" width="250" height="500">
+
+This image is a mockup of the users home page when starting the app. The "User ID" button at the top would have the actual User ID of that user in it. Clicking the button would bring the user to their profile page. The browse problem button brings the user to the list of their problems. View problem map brings up a map of all problem geo location pins. This button could be moved somewhere else, but I was not sure where would be the best location for it at the moment so I put it on the home page so we don't forget about it. The caregiver name button shows your caregivers name if you have one, and pushing the button brings up an alertview showing the caregivers phone number and email. 
+
+
+## **Doctor Home Page ui**
+
+<img src="https://i.imgur.com/kXJ4q6l.png" width="250" height="500">
+
+A caregiver/doctor profile will have a different home page. I'm not sure from the requirements if doctors have regular userid's like patients, if they do not then their name can be in the button at the top. Clicking this button will bring the doctor/caregiver to their profile. The browse patients button brings the doctor/caregiver to the list of patients registered to them. The order skipthedishes button is self explanatory, after so many years of school a doctor deserves a little bit of convenience.
+
+
+
 ## **User Browse Problems page ui:**
 
 <img src="https://i.imgur.com/gKtecpY.png" width="250" height="500">
@@ -31,6 +46,12 @@ Records can contain an image, comment, doctor comment, body location and geo-loc
 <img src="https://i.imgur.com/DrcBwpF.png" width="250" height="500"> <img src="https://i.imgur.com/EcEYjdk.png" width="250" height="500"> 
 
 The first ui here represents the alertview that would appear when the user selects to add a new image to a record. It would appear overtop the record screen. The second image is the result of if the user selects to choose an image from gallery. A number of images can be selected to add to the record, but an error will occur if the number of added images exceeds the limit of images per record. Selecting camera in the alertview would cause the devices camera to be used (if it has one) to take a new image which would then be added to the record
+
+## **Add Geo Location to record :**
+
+<img src="https://i.imgur.com/NDb5HBN.png" width="250" height="500">
+
+The screen here would appear after selecting the add geo location button on a record. When the user taps on a location, a pin is set down on the map. Pressing the add selected point button adds that point on the map as a geo location to the record.
 
 
 ## **User view and edit profile page ui:**
