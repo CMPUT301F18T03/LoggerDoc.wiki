@@ -399,3 +399,4 @@
 |5.1.2| System associates the photograph with the front of the body|
 |5.2| User chooses "Back Body Photograph" option|
 |5.2.1| System associates the photograph with the back of the body|
+|**Related Artifacts:**| US 11.01.01|
