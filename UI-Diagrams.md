@@ -1,4 +1,4 @@
-## **User Home Page ui**
+## **Patient Home Page ui**
 
 <img src="https://i.imgur.com/iybt5ZB.png" width="250" height="500">
 
@@ -11,11 +11,13 @@ This is a map of problems of a patient. Each pin on the map represents a geo loc
 
 
 
-## **Doctor Home Page ui**
+## **Caregiver Home Page ui**
 
 <img src="https://i.imgur.com/kXJ4q6l.png" width="250" height="500">
 
 A caregiver/doctor profile will have a different home page. I'm not sure from the requirements if doctors have regular userid's like patients, if they do not then their name can be in the button at the top. Clicking this button will bring the doctor/caregiver to their profile. The browse patients button brings the doctor/caregiver to the list of patients registered to them. The order skipthedishes button is self explanatory, after so many years of school a doctor deserves a little bit of convenience.
+
+
 
 
 ## **Caregiver Browse Patients page ui:**
@@ -24,23 +26,35 @@ A caregiver/doctor profile will have a different home page. I'm not sure from th
 
 Selecting any element of this list brings the caregiver to that patients browse problems page. The profile button at the top actually probably doesnt need to be there. A home button could be added to go back to the home page, but a simple back button on the phone would do the same thing. 
 
+## **Caregiver Add Patient**
+
+<img src="https://i.imgur.com/fW5j4MD.png" width="250" height="500">
+
+A caregiver can enter their patients user id here and press add. If there is a user with that ID, they are added to the caregivers list of patients. 
 
 
-## **User Browse Problems page ui:**
+
+## **Patient and Caregiver Browse Problems page ui:**
 
 <img src="https://i.imgur.com/YDn7rEz.png" width="250" height="500">
 
 Listed problems can be viewed by pressing the problem. On a press, the problem view screen appears. The userID button shows the patients contact info in an alertview when pressed. The search button brings the user to a page where keywords can be searched. The add a new problem button creates a new problem and brings the user to the edit problem page for the new problem. The profile button does not need to be there, but a home button could be there instead to bring the user back to their home screen. 
 
+## **Search page**
+
+<img src="https://i.imgur.com/xaXXn6P.png" width="250" height="500">
+
+This page allows the user to enter in a keyword into each of the 3 boxes of different criteria, and any results matching all three will appear on the browse problems list afterwards. Leaving any box blank will not filter any results by that criteria. Then when all three boxes are left blank, all problems will be shown. 
 
 
-## **User View Problem page ui:**
+
+## **Patient and Caregiver View Problem page ui:**
 
 <img src="https://i.imgur.com/qp77lNp.png" width="250" height="500"> <img src="https://i.imgur.com/ctlxPEY.png" width="250" height="500">
 
 The edit problem button allows the user to edit the name, date and description fields. Records are stored in a list and each record can be viewed by pressing on that record in the list. New records can be added by selecting the new record button. If the page is scrolled down, the doctors comments can be viewed. 
 
-## **User edit Problem page ui:**
+## **Patient and Caregiver Edit Problem Page ui:**
 
 <img src="https://i.imgur.com/eXminWX.png" width="250" height="500">
 
@@ -52,7 +66,7 @@ Text views are editable, each text view is saved if changes are accepted and any
 
 <img src="https://i.imgur.com/blZbLJM.png" width="250" height="500"> <img src="https://i.imgur.com/STx7vjp.png" width="250" height="500">  
 
-Records can contain an image, comment, doctor comment, body location and geo-location, but none of these are mandatory? Each of the listed information earlier can be added using a button similar to the add geo-location button shown in the drawing if they are missing. The first picture shows a newly created record, nothing is added to the record yet. **TODO: draw ui layout for the screens asking whether gallery or camera will be used for a new image**. The second image shows a record with some information added to it and the record is scrolled up, the third picture shows the same view after scrolling down. Credits to Pablo Picasso (1881 - 1973) for the human shaped art. 
+Records can contain an image, comment, doctor comment, body location and geo-location, but none of these are mandatory?  The first picture shows a newly created record, nothing is added to the record yet. Each button in the first image allows a user to add that part to a record. The second image shows a record with some information added to it and the record is scrolled up, the third picture shows the same view after scrolling down. After more than one image is added, a slideshow button would appear which would allow a user to view all of the images added to the record like a slideshow. Each press of the screen would bring up the next image. Credits to Pablo Picasso (1881 - 1973) for the human shaped art, although we should actually have the body location images here instead. **TODO: Add a search button next to the record list which brings the user to the search page. Also, I think that adding a body location to a record should allow a user to pick from their body locations uploaded, and then drop a pin on the image in the location of the issue.**
 
 ## **Add Picture to record :**
 
@@ -67,11 +81,11 @@ The first ui here represents the alertview that would appear when the user selec
 The screen here would appear after selecting the add geo location button on a record. When the user taps on a location, a pin is set down on the map. Pressing the add selected point button adds that point on the map as a geo location to the record.
 
 
-## **User view and edit profile page ui:**
+## **Patient and Caregiver view and edit profile page ui:**
 
 <img src="https://i.imgur.com/UIS4cD7.png" width="250" height="500"> <img src="https://i.imgur.com/lc1y9TG.png" width="250" height="500"> 
 
-Should user id be editable?
+Should user id be editable? **TODO: The user should be able to add body location images to their profile.**
 
 
 
