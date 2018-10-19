@@ -400,3 +400,23 @@
 |5.2| User chooses "Back Body Photograph" option|
 |5.2.1| System associates the photograph with the back of the body|
 |**Related Artifacts:**| US 11.01.01, 11.03.01|
+
+|**ID**|**UC-22**|
+|-------------|-------------|
+|**Title**|Offline Behaviour of the App|
+|**Participating Actors:**| Patient|
+|**Goal**|User would like add or edit problems and records while they are off the network|
+|**Trigger**|User has something to add/edit|
+|**Pre-condition**|User is not connected to the network|
+|**Post-condition**|The changes the user has made is synchronized once the user is reconnected to the network|
+|**Basic Flow:**||
+|1.|User selects a record to edit/delete or a problem to add|
+|2.|System saves changes locally|
+|3.|User is online|
+|4.|System synchronizes changes|
+|**Exceptions**|
+|2.1|System is unable to save changes locally|
+|2.1.1|System shows an error message "Unable to save"|
+|4.1|System is unable to synchronize changes|
+|4.1.1.| System shows synchronization failed|
+|**Related Artifacts:**|US 08.01.01|
