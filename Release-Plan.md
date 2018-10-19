@@ -21,6 +21,7 @@
 |**UC-18 (Search for problems of a patient)** | TBD |
 |**UC-19 (Search for records)** | TBD               |
 |**UC-20 (Search for records of a patient)** | TBD  |
+|**UC-21 (Upload a body location photograph)** | TBD |
 
 ## Project Part 5 -- Final Release
 **The final release for LoggerDoc! All of these use cases are scheduled to be completed for the release of the app.
@@ -31,5 +32,6 @@ These are Use Cases that are not as important to the core functionality of the a
 |**UC-14 (Slideshow mode for photos)** | TBD           |
 |**UC-15 (Add GeoLocation on map for a record)** | TBD |
 |**UC-16 (View map of all records)** | TBD |
+|**UC-22 (Offline Behaviour of the app)** | TBD |
 |**Wow factor**   | TBD |
 
