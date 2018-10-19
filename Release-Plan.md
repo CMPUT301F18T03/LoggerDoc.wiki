@@ -2,6 +2,12 @@
 
 **All of these Uses cases will be done for the release of Project part 4 including having server connectivity working through elasticsearch. Everything not done for the release of part 4 will be done for part 5. Focusing on basic functionality with server.**
 
+**Use cases with a high priority are items that need to be done as soon as possible. These items correlate with the basic functionality of the app**
+
+**Use cases with a medium priority are items that can be added after the app has basic functionality**
+
+**Use cases with a low priority are items that can be done last as we will need all of the prior use cases to be implemented for them to be added**
+
 |**Use Case**           |**Priority**                         |**Date Completed**         |
 |-----------------------|-------------------------------------|---------------------------|
 |**UC-01 (Add a problem)** |     **High**                     | TBD                       |
