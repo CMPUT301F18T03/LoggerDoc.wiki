@@ -4,6 +4,12 @@
 
 This image is a mockup of the users home page when starting the app. The "User ID" button at the top would have the actual User ID of that user in it. Clicking the button would bring the user to their profile page. The browse problem button brings the user to the list of their problems. View problem map brings up a map of all problem geo location pins. This button could be moved somewhere else, but I was not sure where would be the best location for it at the moment so I put it on the home page so we don't forget about it. The caregiver name button shows your caregivers name if you have one, and pushing the button brings up an alertview showing the caregivers phone number and email. 
 
+## **Problem map ui**
+<img src="https://i.imgur.com/prl347C.png" width="250" height="500">
+
+This is a map of problems of a patient. Each pin on the map represents a geo location of a record of a problem of that patient. Pressing a pin could bring the user to that record?
+
+
 
 ## **Doctor Home Page ui**
 
@@ -12,12 +18,19 @@ This image is a mockup of the users home page when starting the app. The "User I
 A caregiver/doctor profile will have a different home page. I'm not sure from the requirements if doctors have regular userid's like patients, if they do not then their name can be in the button at the top. Clicking this button will bring the doctor/caregiver to their profile. The browse patients button brings the doctor/caregiver to the list of patients registered to them. The order skipthedishes button is self explanatory, after so many years of school a doctor deserves a little bit of convenience.
 
 
+## **Caregiver Browse Patients page ui:**
+
+<img src="https://i.imgur.com/SlT1mC5.png" width="250" height="500">
+
+Selecting any element of this list brings the caregiver to that patients browse problems page. The profile button at the top actually probably doesnt need to be there. A home button could be added to go back to the home page, but a simple back button on the phone would do the same thing. 
+
+
 
 ## **User Browse Problems page ui:**
 
-<img src="https://i.imgur.com/gKtecpY.png" width="250" height="500">
+<img src="https://i.imgur.com/YDn7rEz.png" width="250" height="500">
 
-Listed problems can be viewed by pressing the problem. On a press, the problem view screen appears. A Users profile can be viewed by pressing the profile button.
+Listed problems can be viewed by pressing the problem. On a press, the problem view screen appears. The userID button shows the patients contact info in an alertview when pressed. The search button brings the user to a page where keywords can be searched. The add a new problem button creates a new problem and brings the user to the edit problem page for the new problem. The profile button does not need to be there, but a home button could be there instead to bring the user back to their home screen. 
 
 
 
