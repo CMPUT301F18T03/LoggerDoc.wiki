@@ -389,4 +389,13 @@
 |6.| System uploads the photograph to the user's profile|
 |7.| User can clearly see the newly uploaded body location photograph|
 |**Exceptions**||
-|
+|3.1| User chooses "Choose from Gallery" option|
+|3.1.1| Gallery opens|
+|3.1.2| User chooses a picture and returns to step 4.|
+|3.2| User chooses from "Take a New Picture"|
+|3.2.1| System opens the camera|
+|3.2.2| User takes a photograph and returns to step 4.|
+|5.1| User chooses "Front Body Photograph" option|
+|5.1.2| System associates the photograph with the front of the body|
+|5.2| User chooses "Back Body Photograph" option|
+|5.2.1| System associates the photograph with the back of the body|
