@@ -420,3 +420,18 @@
 |4.1|System is unable to synchronize changes|
 |4.1.1.| System shows synchronization failed|
 |**Related Artifacts:**|US 08.01.01|
+
+|**ID**|**UC-23**|
+|-------------|-------------|
+|**Title**|View Records|
+|**Participating Actors:**| Patient or Care Provider|
+|**Goal**|User would like to view records for a problem|
+|**Trigger**|User goes to problem browser.|
+|**Pre-condition**|User is logged in|
+|**Post-condition**|N/A|
+|**Basic Flow:**||
+|1.|User is presented with a list of their problems by title|
+|2.|User can click a problem to see a list of records|
+|2.|User can click a record to see additional information|
+|3.|User can see geo-location, body location, photo, timestamp.|
+|**Related Artifacts:**|US 02.01.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01|
