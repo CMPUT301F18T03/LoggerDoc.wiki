@@ -450,3 +450,22 @@
 |1.| User presses the "+ Add a record" button|
 |2.| User adds a comment to the new record|
 |Related Artifacts:| US 02.07.01|
+
+|ID       |UC-25|
+|--------------|---------------------------------------|
+|Use Case Name       |Add comments|
+|Participating Actors|Patient     |
+|Goal  |The patient wants to add body-locations|
+|Trigger| Patient adds a body location record|
+|Pre-condition| Patient is logged in and looking at a record |
+|Post-condition| N/A|
+|Basic Flow:| |
+|1.| User presses the "add a body location" button|
+|2.| User is presented with a gallery of their body location images|
+|3.| User selects an image|
+|3.| User is presented with their image, and is able to tap to create a marker|
+|4.| When the user has placed their marker, they press "Submit" and their body location is saved|
+|Exceptions||
+|2.1| User has no body location images|
+|2.2| User is prompted to create a body location image.|
+|Related Artifacts:| US 11.02.01, US 11.04.01|
