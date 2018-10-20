@@ -13,6 +13,6 @@
 |**Search**      | User is able to look up problems by keywords and find problems that contain keywords, that are near a geo-location or that are near a body location |
 |**Body Location** | Where on the body is the picture showing (front/back, arm/leg) |
 |**Record** | A record is attached to a problem. A record can be a photo, description/comment or a Geo-Location|
-
+|**Ad** | An advertisement will be displayed to the user |
 # License
  LoggerDoc is licensed under the [Apache 2.0](https://github.com/CMPUT301F18T03/LoggerDoc/blob/master/LICENSE)
