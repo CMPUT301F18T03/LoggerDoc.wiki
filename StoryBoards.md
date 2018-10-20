@@ -1,8 +1,8 @@
-# StoryBoard
+## StoryBoard
 
-uc-01:
+# uc-01:
 
-uc-02:
+# uc-02:
 
 <img src="https://imgur.com/pBoRQTL.png" width="250" height="500">
 
@@ -12,26 +12,99 @@ User clicks where arrow point and browse problem ui appears
 
 This ui displays all problems or it displays a string saying "no problems to show"
 
-uc-03:
+# uc-03:
 
-uc-04:
+# uc-04:
 
 
 <img src="https://imgur.com/pBoRQTL.png" width="250" height="500">
 
+User clicks browse problem and all problem are brought up
 
 <img src="https://imgur.com/FkpCwpv.png" width="250" height="500">
 
 Select desired problem to delete
 
 
-<img src="https://imgur.com/rSTEjD6.png" width="250" height="500">
+<img src="https://imgur.com/rSTEjD6.png" width="300" height="500">
+
+<p>
 
 <img src="https://imgur.com/EfZRBdV.png" width="250" height="500">
 
 
-All field previously filled will be filled with the data there prior and clciking the delete button will delete the entry. the app return to the brows data page and the entry clicked on will no longer be there.
+All field previously filled will be filled with the data there prior and clicking the delete button will delete the entry. the app return to the brows data page and the entry clicked on will no longer be there.
 
+# uc-5.0:
+
+# uc-6.0:
+
+# uc-7.0:
+
+# uc-8.0:
+
+<img src="https://imgur.com/5pBa8xF.png" width="250" height="500">
+
+User clicks the user id button and brings up the user profile activity.
+
+<img src="https://imgur.com/L6dBUgG.png" width="250" height="500">
+
+<p>
+
+<img src="https://imgur.com/65z2Mbr.png" width="250" height="500">
+
+if the user clicks on the back button in the android ui it will return them to the home page. 
+
+<img src="https://imgur.com/i3znZqd.png" width="250" height="500">
+
+# uc-9.0:
+
+<img src="https://imgur.com/gzmpbif.png" width="250" height="500">
+
+Care giver clicks on browse patients
+
+<img src="https://imgur.com/Qnx1HB1.png" width="250" height="500">
+
+<p>
+
+<img src="https://imgur.com/B5e2uYN.png" width="250" height="500">
+
+list of patients of that care giver are shown or if no patients are of this care giver print "No patients to show".
+
+# uc-10.0:
+
+
+<img src="https://imgur.com/gzmpbif.png" width="250" height="500">
+
+Care giver clicks on browse patients
+
+<img src="https://imgur.com/Qnx1HB1.png" width="250" height="500">
+
+<p>
+
+<img src="https://imgur.com/B5e2uYN.png" width="250" height="500">
+
+<p>
+
+<img src="https://imgur.com/lACmzhE.png" width="250" height="500">
+
+user clicks add patient and brings them to an add patient activity.
+
+<img src="https://imgur.com/QS6hXDu.png" width="250" height="500">
+
+User now enters the patient id and clicks add the system now checks the user id exists.
+
+ID EXISTS: 
+
+<img src="https://imgur.com/B5e2uYN.png" width="250" height="500">
+
+app returns to the browse patients page 
+
+ID DOESN'T EXIST:
+
+<img src="https://imgur.com/lACmzhE.png" width="250" height="500">
+
+app returns to add patient for user to try again
 
 
 
