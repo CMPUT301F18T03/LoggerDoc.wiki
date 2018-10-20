@@ -189,7 +189,7 @@
 |**Basic Flow:**| |
 |1.|User selects a patient|
 |2.|List of the select patient's problems is shown|
-|**Related Artifacts:**|US 06.01.01, US 07.01.01|
+|**Related Artifacts:**|US 06.01.01, US 07.01.02|
 
 |**ID**|**UC-12**|
 |-------------|-------------|
@@ -211,7 +211,7 @@
 |5.1.2|The application asks if the user is sure they want to save an empty comment?|
 |5.1.2.1|If the user selects yes, then go to 6.| 
 |5.1.2.2|If the user selects no, then go to 4.|
-|**Related Artifacts:**|US 06.01.01, US 07.01.01, US 07.01.01|
+|**Related Artifacts:**|US 06.01.01, US 07.01.02, US 07.01.03|
 
 |**ID**|**UC-13**|
 |-------------|-------------|
