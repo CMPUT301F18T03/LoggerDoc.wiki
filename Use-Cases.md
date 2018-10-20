@@ -85,8 +85,12 @@
 |**Pre-condition**|The user has selected a problem for viewing|
 |**Post-condition**|The added record is saved and associated with the selected problem|
 |**Basic Flow:**||
-|1.| The user selects the "Add a record" button"|
-|2.| The user|
+|1.| The User selects the "Add a record" button"|
+|2.| The User is presented the new record screen|
+|3.| The User can select from adding an image, location, or comment.|
+|4.| Depending on selection, the user will be prompted to take an image, select one from the gallery, or add a location from the map, or a text comment.|
+|5.| The User will add the data they wish to add.|
+|6.| The User presses save, and the record is saved.|
 |**Related Artifacts:**|US 01.05.01|
 
 |**ID**|**UC-06**|
