@@ -41,5 +41,5 @@ These are Use Cases that are not as important to the core functionality of the a
 |**UC-15 (Add GeoLocation on map for a record)** |   **Low**             | TBD                              | 
 |**UC-16 (View map of all records)** |                 **Low**           | TBD                              |
 |**UC-22 (Offline Behaviour of the app)** |       **Low**                | TBD                              |
-|**Wow factor**   |            **Low**                                   | TBD                              |
+|**UC-26 (Wow Factor)**   |            **Low**                           | TBD                              |
 
