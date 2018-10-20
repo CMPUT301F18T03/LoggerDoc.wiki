@@ -114,5 +114,18 @@ Caregiver is browsing list of patients, and can select one of the patients by cl
 
 <img src="https://i.imgur.com/nxLAqG1.png" width="250" height="500">
 
-App shows the list of that patient's problems
+App shows the list of that patient's problems.
 
+# uc-12.0
+
+<img src="https://i.imgur.com/MBdQkF8.png" width="250" height="500">
+
+Caregiver is browsing the list of a given patient's problems, and selects one of the problems by clicking.
+
+<img src="https://i.imgur.com/AwwSaJY.png" width="250" height="500">
+
+App shows the list of that problem's records.
+
+<img src="https://i.imgur.com/oPE7Kn6.png" width="250" height="500">
+
+Caregiver enters a comment into the field, which is automatically saved to the problem.
