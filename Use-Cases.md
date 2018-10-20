@@ -435,3 +435,16 @@
 |2.|User can click a record to see additional information|
 |3.|User can see geo-location, body location, photo, timestamp.|
 |**Related Artifacts:**|US 02.01.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01|
+
+|ID       |UC-24|
+|--------------|---------------------------------------|
+|Use Case Name       |Add comments|
+|Participating Actors|Care Provider     |
+|Goal  |The care provider wants to add comment records to problems|
+|Trigger| Care Provider presses the comment button|
+|Pre-condition| Care provider is logged in and looking at a patient problem |
+|Post-condition| N/A|
+|Basic Flow:| |
+|1.| User presses the "+ Add a record" button|
+|2.| User adds a comment to the new record|
+|Related Artifacts:| US 02.07.01|
