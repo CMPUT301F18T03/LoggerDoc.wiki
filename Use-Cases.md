@@ -232,12 +232,14 @@
 |2.1| The maximum number of photographs has already been uploaded. 
 |2.1.2|Application shows error message|
 |3.1| The user chooses to take a photo
-|3.1.2| The camera opens and the user takes a picture
+|3.1.1| The user is shown their last picture as a guide.
+|3.1.2| The user presses "ready".
+|3.1.3| The camera opens and the user takes a picture
 |3.2| The user chooses gallery
 |3.2.2| The gallery opens.
 |5.1| The photo exceeds 65536 bytes in size.
 |5.1.2|Application shows an error message. Return to 3.
-|**Related Artifacts:**|US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01|
+|**Related Artifacts:**|US 09.01.01, US 09.01.02, US 09.02.01, US 09.03.01, US 02.09.01|
 
 |**ID**|**UC-14**|
 |-------------|-------------|
