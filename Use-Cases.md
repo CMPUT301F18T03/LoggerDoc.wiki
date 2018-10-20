@@ -205,16 +205,9 @@
 |**Post-condition**|The comment is associated with the patient's problem. The patient should be able to view the comment when viewing the problem|
 |**Basic Flow:**| |
 |1.|The user selects a problem|
-|2.|The application takes the user to a screen where all the record of the problem is shown?
-|3.|The user selects "Add a comment" button|
-|4.|The user adds a comment|
-|5.|The user presses "Save" button|
-|6.|The comment is then saved and associated with the selected problem.|
-|**Exception:**||
-|5.1|The comment field is empty.
-|5.1.2|The application asks if the user is sure they want to save an empty comment?|
-|5.1.2.1|If the user selects yes, then go to 6.| 
-|5.1.2.2|If the user selects no, then go to 4.|
+|2.|The application takes the user to a screen where all the record of the problem is shown|
+|3.|The user adds a comment in the comment field|
+|4.|The comment is then saved and associated with the selected problem.|
 |**Related Artifacts:**|US 06.01.01, US 07.01.02, US 07.01.03|
 
 |**ID**|**UC-13**|
