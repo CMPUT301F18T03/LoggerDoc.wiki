@@ -450,7 +450,7 @@
 
 |ID       |UC-25|
 |--------------|---------------------------------------|
-|Use Case Name       |Add comments|
+|Use Case Name       |Add Body Location Record|
 |Participating Actors|Patient     |
 |Goal  |The patient wants to add body-locations|
 |Trigger| Patient adds a body location record|
@@ -466,3 +466,20 @@
 |2.1| User has no body location images|
 |2.2| User is prompted to create a body location image.|
 |Related Artifacts:| US 11.02.01, US 11.04.01|
+
+|ID       |UC-26|
+|--------------|---------------------------------------|
+|Use Case Name       |Wow Factor - Advertisements|
+|Participating Actors|Patient, Care Giver  |
+|Goal  |Make money to support developers|
+|Trigger| User clicks on an ad |
+|Pre-condition| Patient or Care Giver is using the app |
+|Post-condition| N/A|
+|Basic Flow:| |
+|1.| User presses clicks on an ad|
+|2.| User is taken away from the app screen|
+|3.| If user clicks back, they are taken back to screen they were on|
+|Exceptions||
+|1.0| User has no internet connection|
+|1.1| Ads are not displayed|
+|Related Artifacts:| Wow Factor |
