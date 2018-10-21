@@ -33,17 +33,15 @@
 
 ## UC-05: Add a record to a problem
 
-<img src="https://imgur.com/lc9A4Pd.png" width="165" height="300"> =>
-<img src="https://imgur.com/gzfTJDR.png" width="165" height="300"> =>
-<img src="https://imgur.com/1LRRSGG.png" width="165" height="300"> =>
-<img src="https://imgur.com/LvjlDpo.png" width="165" height="300"> =>
-<img src="https://imgur.com/ua5LkS6.png" width="165" height="300"> 
+<img src="https://i.imgur.com/AxQHCp0.png">
 
 (1) user clicks their user id
 
 (2) from the user profile page they then click on the edit profile button
 
 (3) when they edit the profile if they violate any constraint that specific field will be highlighted red and the user will be given an opportunity to fix the mistake
+
+(4) Once user has entered in valid information they will click save to save the changes.
 
 ## UC-06: Create Profile
 
