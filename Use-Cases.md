@@ -349,7 +349,7 @@
 |5.| User chooses an option|
 |6.| System uploads the photograph to the user's profile|
 |7.| User can clearly see the newly uploaded body location photograph|
-|**Exceptions**||
+|**Exceptions:**||
 |3.1| User chooses "Choose from Gallery" option|
 |3.1.1| Gallery opens|
 |3.1.2| User chooses a picture and returns to step 4.|
@@ -375,7 +375,7 @@
 |2.|System saves changes locally|
 |3.|User is online|
 |4.|System synchronizes changes|
-|**Exceptions**|
+|**Exceptions:**|
 |2.1|System is unable to save changes locally|
 |2.1.1|System shows an error message "Unable to save"|
 |4.1|System is unable to synchronize changes|
@@ -399,49 +399,49 @@
 
 |**ID**       |**UC-22**|
 |--------------|---------------------------------------|
-|Use Case Name       |Add comments|
-|Participating Actors|Care Provider     |
-|Goal  |The care provider wants to add comment records to problems|
-|Trigger| Care Provider presses the comment button|
-|Pre-condition| Care provider is logged in and looking at a patient problem |
-|Post-condition| N/A|
-|Basic Flow:| |
+|**Use Case Name**       |Add comments|
+|**Participating Actors**|Care Provider     |
+|**Goal ** |The care provider wants to add comment records to problems|
+|**Trigger**| Care Provider presses the comment button|
+|**Pre-condition**| Care provider is logged in and looking at a patient problem |
+|**Post-condition**| N/A|
+|**Basic Flow:**| |
 |1.| User presses the "+ Add a record" button|
 |2.| User adds a comment to the new record|
 |Related Artifacts:| US 02.07.01|
 
 |**ID  **     |**UC-23**|
 |--------------|---------------------------------------|
-|Use Case Name       |Add Body Location Record|
-|Participating Actors|Patient     |
-|Goal  |The patient wants to add body-locations|
-|Trigger| Patient adds a body location record|
-|Pre-condition| Patient is logged in and looking at a record |
-|Post-condition| N/A|
-|Basic Flow:| |
+|**Use Case Name**       |Add Body Location Record|
+|**Participating Actors**|Patient     |
+|**Goal ** |The patient wants to add body-locations|
+|**Trigger**| Patient adds a body location record|
+|**Pre-condition**| Patient is logged in and looking at a record |
+|**Post-condition**| N/A|
+|**Basic Flow:**| |
 |1.| User presses the "add a body location" button|
 |2.| User is presented with a gallery of their body location images|
 |3.| User selects an image|
 |3.| User is presented with their image, and is able to tap to create a marker|
 |4.| When the user has placed their marker, they press "Submit" and their body location is saved|
-|Exceptions||
+|**Exceptions:**||
 |2.1| User has no body location images|
 |2.2| User is prompted to create a body location image.|
-|Related Artifacts:| US 11.02.01, US 11.04.01|
+|**Related Artifacts:**| US 11.02.01, US 11.04.01|
 
 |**ID**       |**UC-24**|
 |--------------|---------------------------------------|
-|Use Case Name       |Wow Factor - Advertisements|
-|Participating Actors|Patient, Care Giver  |
-|Goal  |Make money to support developers|
-|Trigger| User clicks on an ad |
-|Pre-condition| Patient or Care Giver is using the app |
-|Post-condition| N/A|
-|Basic Flow:| |
+|**Use Case Name**       |Wow Factor - Advertisements|
+|**Participating Actors**|Patient, Care Giver  |
+|**Goal  **|Make money to support developers|
+|**Trigger**| User clicks on an ad |
+|**Pre-condition**| Patient or Care Giver is using the app |
+|**Post-condition**| N/A|
+|**Basic Flow:**| |
 |1.| User presses clicks on an ad|
 |2.| User is taken away from the app screen|
 |3.| If user clicks back, they are taken back to screen they were on|
-|Exceptions||
+|**Exceptions:**||
 |1.0| User has no internet connection|
 |1.1| Ads are not displayed|
-|Related Artifacts:| Wow Factor |
+|**Related Artifacts:**| Wow Factor |
