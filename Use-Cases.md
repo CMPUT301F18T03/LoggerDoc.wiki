@@ -58,9 +58,9 @@
 |3.1|User leaves the title, start date or description empty"|
 |3.1.1|Field is highlighted in red and the changes are not saved|
 |3.2|User edits the title and the input is more than 30 characters|
-|3.2.1|Application shows an error message and restricts the user input|
+|3.2.1|Application shows an error message and returns to Step 3|
 |3.3|User edits the description and the input is more than 300 characters|
-|3.3.1|Application shows an error message and restricts the user input|
+|3.3.1|Application shows an error message and returns to Step 3|
 |**Related Artifacts:**|US 01.03.01, US 01.01.02, US 01.01.03, US 01.02.01,US 01.01.01|
 
 |**ID**|**UC-04**|
