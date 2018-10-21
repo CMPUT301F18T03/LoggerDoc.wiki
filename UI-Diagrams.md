@@ -9,6 +9,11 @@ This image is a mockup of the users home page when starting the app. The "User I
 
 This is a map of problems of a patient. Each pin on the map represents a geo location of a record of a problem of that patient. Pressing a pin could bring the user to that record?
 
+## **Login ui**
+
+<img src="https://imgur.com/Xs1faFM.png" width="250" height="500">
+
+user can enter their log in info and login or highlight red if invalid input. user can also click create account and make an account from there.
 
 
 ## **Caregiver Home Page ui**
