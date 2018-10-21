@@ -13,7 +13,7 @@
 
 ## UC-02: Browse Problems
 
-<img src="https://imgur.com/pBoRQTL.png" width="165" height="300"> ====> <img src="https://imgur.com/EfZRBdV.png" width="165" height="300">
+<img src="https://i.imgur.com/9HpLzZo.png">
 
 (1) User clicks where arrow point and browse problem ui appears
 
