@@ -140,21 +140,15 @@
 
 ## UC-16: Viewing a map of all patient records
 
-<img src="https://i.imgur.com/6oPlSuS.png" width="250" height="500">
+<img src="https://i.imgur.com/nZec5Va.png">
 
-A patient or caregiver can press the "View Problem Map" button on the main patient screen.
+(1) A patient or caregiver can press the "View Problem Map" button on the main patient screen.
 
-<img src="https://i.imgur.com/UuqyCzC.png" width="250" height="500">
+(2) If there is no internet connection, the app will display an error message.
 
-If there is no internet connection, the app will display an error message.
+(3) The app shows a map of all geo locations that have been tagged in records.
 
-<img src="https://i.imgur.com/iDG5gBs.png" width="250" height="500">
-
-The app shows a map of all geo locations that have been tagged in records.
-
-<img src="https://i.imgur.com/eK78vT5.png" width="250" height="500">
-
-The user is returned to the patient's screen.
+(4) The user is returned to the patient's screen.
 
 ## UC-17: Searching a patient's records by keywords
 
