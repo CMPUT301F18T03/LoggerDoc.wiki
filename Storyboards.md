@@ -2,8 +2,15 @@
 
 ## UC-01: Add a problem
 
-<img src="https://i.imgur.com/YDn7rEz.png" width="150" height="300"> => <img src="https://i.imgur.com/TBP0Qw8.png" width="150" height="300"> => <img src="https://imgur.com/259eWim.png" width="150" height="300">
+<img src="https://i.imgur.com/YDn7rEz.png" width="150" height="300"> => <img src="https://i.imgur.com/TBP0Qw8.png" width="150" height="300"> => <img src="https://imgur.com/UlQIXpN.png" width="150" height="300"> => <img src="https://imgur.com/9mEASIY.png" width="150" height="300">
 
+(1) User will click on add problem
+
+(2) User will fill in problem title, pick a date and add a description
+
+(3) User will click on create and the system saves the problem
+
+(4) User is sent back to the browse problems screen and the new problem is added to problems list
 
 ## UC-02: Browse Problems
 
