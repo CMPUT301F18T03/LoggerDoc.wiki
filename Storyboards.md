@@ -20,6 +20,15 @@
 (2) This ui displays all problems or it displays a string saying "no problems to show"
 
 ## UC-03: Edit existing problems
+<img src="https://imgur.com/9pieRMj.png">
+
+(1) user select problem they wish to edit 
+
+(2) the user clicks edit and input the edits they want to make
+
+(3) if a valid input they will return to the browse page with their updates added
+
+(4) Otherwise they will be shown an error message and highlight invalid fields in red.
 
 ## UC-04: Delete a problem
 
@@ -33,15 +42,17 @@
 
 ## UC-05: Add a record to a problem
 
-<img src="https://i.imgur.com/PLLhwhv.png">
+<img src="https://imgur.com/lc9A4Pd.png" width="165" height="300"> =>
+<img src="https://imgur.com/gzfTJDR.png" width="165" height="300"> =>
+<img src="https://imgur.com/1LRRSGG.png" width="165" height="300"> =>
+<img src="https://imgur.com/LvjlDpo.png" width="165" height="300"> =>
+<img src="https://imgur.com/ua5LkS6.png" width="165" height="300"> 
 
 (1) user clicks their user id
 
 (2) from the user profile page they then click on the edit profile button
 
 (3) when they edit the profile if they violate any constraint that specific field will be highlighted red and the user will be given an opportunity to fix the mistake
-
-(4) Once user has entered in valid information they will click save to save the changes.
 
 ## UC-06: Create Profile
 
@@ -218,7 +229,7 @@ The app shows a map of all geo locations that have been tagged in records.
 
 The user is returned to the patient's screen.
 
-## UC-17: Searching a patient's problems by keywords
+## UC-17: Searching a patient's records by keywords
 
 <img src="https://i.imgur.com/wzuKFP2.png" width="250" height="500">
 
@@ -235,21 +246,3 @@ The user fills out the search boxes with chosen filter words, then presses searc
 <img src="https://i.imgur.com/gD5tk6U.png" width="250" height="500">
 
 The user is returned to the list of problems, filtered by the provided keywords.
-
-## UC-18: Searching a problem's records by keywords
-
-<img src="https://i.imgur.com/DNpRYSq.png" width="250" height="500">
-
-The user presses "search records" from the list of a problem's records.
-
-<img src="https://i.imgur.com/kzPE4rd.png" width="250" height="500">
-
-The user is prompted with a search screen.
-
-<img src="https://i.imgur.com/o1UJp3M.png" width="250" height="500">
-
-The user fills out the search boxes with chosen filter words, then presses search.
-
-<img src="https://i.imgur.com/zMlCl2E.png" width="250" height="500">
-
-The user is returned to the list of records, filtered by the provided keywords.
