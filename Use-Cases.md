@@ -397,24 +397,11 @@
 |3.|User can see geo-location, body location, photo, timestamp.|
 |**Related Artifacts:**|US 02.01.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01|
 
-|**ID**       |**UC-22**|
-|--------------|---------------------------------------|
-|**Use Case Name**       |Add comments|
-|**Participating Actors**|Care Provider     |
-|**Goal ** |The care provider wants to add comment records to problems|
-|**Trigger**| Care Provider presses the comment button|
-|**Pre-condition**| Care provider is logged in and looking at a patient problem |
-|**Post-condition**| N/A|
-|**Basic Flow:**| |
-|1.| User presses the "+ Add a record" button|
-|2.| User adds a comment to the new record|
-|Related Artifacts:| US 02.07.01|
-
-|**ID  **     |**UC-23**|
+|**ID  **     |**UC-22**|
 |--------------|---------------------------------------|
 |**Use Case Name**       |Add Body Location Record|
 |**Participating Actors**|Patient     |
-|**Goal ** |The patient wants to add body-locations|
+|**Goal** |The patient wants to add body-locations|
 |**Trigger**| Patient adds a body location record|
 |**Pre-condition**| Patient is logged in and looking at a record |
 |**Post-condition**| N/A|
@@ -429,11 +416,11 @@
 |2.2| User is prompted to create a body location image.|
 |**Related Artifacts:**| US 11.02.01, US 11.04.01|
 
-|**ID**       |**UC-24**|
+|**ID**       |**UC-23**|
 |--------------|---------------------------------------|
 |**Use Case Name**       |Wow Factor - Advertisements|
 |**Participating Actors**|Patient, Care Giver  |
-|**Goal  **|Make money to support developers|
+|**Goal**|Make money to support developers|
 |**Trigger**| User clicks on an ad |
 |**Pre-condition**| Patient or Care Giver is using the app |
 |**Post-condition**| N/A|
