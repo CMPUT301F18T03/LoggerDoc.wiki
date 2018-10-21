@@ -52,6 +52,16 @@
 
 ## UC-06: Create Profile
 
+<img src="https://imgur.com/guwCLjI.png">
+
+(1) user clicks create account
+
+(2) user is brought to page where they can enter their information
+
+(3) user enters info if correct they are brought back and prompted to log in
+
+(3.5) if they enter invalid information or user id is used the app will highlight fields in red
+
 ## UC-07: Edit contact information
 
 <img src="https://imgur.com/xqon8Nw.png">
