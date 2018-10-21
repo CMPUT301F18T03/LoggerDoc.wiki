@@ -16,7 +16,8 @@
 
 ## UC-04: Delete a problem
 
-<img src="https://imgur.com/pBoRQTL.png" width="165" height="300"> <img src="https://imgur.com/FkpCwpv.png" width="165" height="300"> <img src="https://imgur.com/rSTEjD6.png" width="180" height="300">
+<img src="https://imgur.com/pBoRQTL.png" width="165" height="300"> => <img src="https://imgur.com/FkpCwpv.png" width="165" height="300">=>
+<img src="https://imgur.com/rSTEjD6.png" width="180" height="300"> =>
 <img src="https://imgur.com/EfZRBdV.png" width="150" height="300">
 
 (1) User clicks browse problem and all problem are brought up
@@ -172,3 +173,39 @@ Clicking on the displayed image will cycle the slideshow to the next image.
 <img src="https://i.imgur.com/cldYGiC.png" width="250" height="500">
 
 After the slideshow is completed, or if "back" is pressed, the user will be returned to the problem screen.
+
+## UC-15: Add a geo location to a record
+
+<img src="https://i.imgur.com/jN14qMe.png" width="250" height="500">
+
+The user clicks on the "Add a Geo Location" button for a record.
+
+<img src="https://i.imgur.com/Ne1xlOn.png" width="250" height="500">
+
+If there is already a geo location associated with the record, the app asks if the user wants to overwrite it.
+
+<img src="https://i.imgur.com/RC9MWW0.png" width="250" height="500">
+
+The user clicks on a location on the map to specify a geo location.
+
+<img src="https://i.imgur.com/TDonPUr.png" width="250" height="500">
+
+The geo location is added and saved to the record.
+
+## UC-15: Add a geo location to a record
+
+<img src="https://i.imgur.com/jN14qMe.png" width="250" height="500">
+
+The user clicks on the "Add a Geo Location" button for a record.
+
+<img src="https://i.imgur.com/Ne1xlOn.png" width="250" height="500">
+
+If there is already a geo location associated with the record, the app asks if the user wants to overwrite it.
+
+<img src="https://i.imgur.com/RC9MWW0.png" width="250" height="500">
+
+The user clicks on a location on the map to specify a geo location.
+
+<img src="https://i.imgur.com/TDonPUr.png" width="250" height="500">
+
+The geo location is added and saved to the record.
