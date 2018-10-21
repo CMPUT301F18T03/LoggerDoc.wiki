@@ -80,19 +80,6 @@
 
 (3) User now enters the patient id and clicks add the system now checks the user id exists.
 
-
-ID EXISTS: 
-
-<img src="https://imgur.com/B5e2uYN.png" width="250" height="500">
-
-app returns to the browse patients page 
-
-ID DOESN'T EXIST:
-
-<img src="https://imgur.com/lACmzhE.png" width="250" height="500">
-
-app returns to add patient for user to try again
-
 ## UC-11: Browse problems of a patient
 
 <img src="https://i.imgur.com/CUfskMm.png" width="250" height="500">
