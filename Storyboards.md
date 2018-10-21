@@ -218,7 +218,7 @@ The app shows a map of all geo locations that have been tagged in records.
 
 The user is returned to the patient's screen.
 
-## UC-17: Searching a patient's records by keywords
+## UC-17: Searching a patient's problems by keywords
 
 <img src="https://i.imgur.com/wzuKFP2.png" width="250" height="500">
 
@@ -235,3 +235,21 @@ The user fills out the search boxes with chosen filter words, then presses searc
 <img src="https://i.imgur.com/gD5tk6U.png" width="250" height="500">
 
 The user is returned to the list of problems, filtered by the provided keywords.
+
+## UC-18: Searching a problem's records by keywords
+
+<img src="https://i.imgur.com/DNpRYSq.png" width="250" height="500">
+
+The user presses "search records" from the list of a problem's records.
+
+<img src="https://i.imgur.com/kzPE4rd.png" width="250" height="500">
+
+The user is prompted with a search screen.
+
+<img src="https://i.imgur.com/o1UJp3M.png" width="250" height="500">
+
+The user fills out the search boxes with chosen filter words, then presses search.
+
+<img src="https://i.imgur.com/zMlCl2E.png" width="250" height="500">
+
+The user is returned to the list of records, filtered by the provided keywords.
