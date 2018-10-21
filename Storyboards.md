@@ -14,21 +14,15 @@
 
 ## UC-04: Delete a problem
 
-<img src="https://imgur.com/pBoRQTL.png" width="250" height="500">
+<img src="https://imgur.com/pBoRQTL.png" width="170" height="300"> <img src="https://imgur.com/FkpCwpv.png" width="190" height="300"> 
+<img src="https://imgur.com/rSTEjD6.png" width="210" height="300"> 
+<img src="https://imgur.com/EfZRBdV.png" width="170" height="300">
 
-User clicks browse problem and all problem are brought up
+(1) User clicks browse problem and all problem are brought up
 
-<img src="https://imgur.com/FkpCwpv.png" width="250" height="500">
+(2) Select desired problem to delete
 
-Select desired problem to delete
-
-<img src="https://imgur.com/rSTEjD6.png" width="300" height="500">
-
-<p>
-
-<img src="https://imgur.com/EfZRBdV.png" width="250" height="500">
-
-All field previously filled will be filled with the data there prior and clicking the delete button will delete the entry. the app return to the brows data page and the entry clicked on will no longer be there.
+(3) All field previously filled will be filled with the data there prior and clicking the delete button will delete the entry. The app returns to the browse data page and the entry clicked on will no longer be there.
 
 ## UC-05: Add a record to a problem
 
