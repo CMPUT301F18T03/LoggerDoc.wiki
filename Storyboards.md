@@ -100,25 +100,17 @@
 
 ## UC-13: Add a photograph to a record
 
-<img src="https://i.imgur.com/oMuZboX.png" width="250" height="500">
+<img src="https://i.imgur.com/3XrA5UD.png">
 
-The user selects "add image" on a record screen.
+(1) The user selects "add image" on a record screen.
 
-<img src="https://i.imgur.com/g3wjsEm.png" width="250" height="500">
+(2) If the maximum number of images has already been reached, an error will be displayed.
 
-If the maximum number of images has already been reached, an error will be displayed.
+(3) The user must select if they want to upload an existing photo, or if they want to take a picture.
 
-<img src="https://i.imgur.com/iu1hevv.png" width="250" height="500">
+(4) If they want to upload an existing photo, the user is then prompted to select an image from their gallery.
 
-The user must select if they want to upload an existing photo, or if they want to take a picture.
-
-<img src="https://i.imgur.com/OnGalDv.png" width="250" height="500">
-
-If they want to upload an existing photo, the user is then prompted to select an image from their gallery.
-
-<img src="https://i.imgur.com/3CPPNAD.png" width="250" height="500">
-
-If the selected image file is too large, an error will be displayed.
+(5) If the selected image file is too large, an error will be displayed.
 
 ## UC-14: Slideshow mode of photo records for a problem
 
