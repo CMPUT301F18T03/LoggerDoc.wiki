@@ -38,7 +38,14 @@ A caregiver can enter their patients user id here and press add. If there is a u
 
 <img src="https://i.imgur.com/YDn7rEz.png" width="250" height="500">
 
-Listed problems can be viewed by pressing the problem. On a press, the problem view screen appears. The userID button shows the patients contact info in an alertview when pressed. The search button brings the user to a page where keywords can be searched. The add a new problem button creates a new problem and brings the user to the edit problem page for the new problem. The profile button does not need to be there, but a home button could be there instead to bring the user back to their home screen. 
+Listed problems can be viewed by pressing the problem. On a press, the problem view screen appears. The userID button shows the patients contact info in an alertview when pressed. The search button brings the user to a page where keywords can be searched. The add a new problem button creates a new problem and brings the user to add new problem page. The profile button does not need to be there, but a home button could be there instead to bring the user back to their home screen. 
+
+
+## **Patient Add a problem page:**
+
+<img src="https://i.imgur.com/TBP0Qw8.png" width="250" height="500">
+
+This is the screen that appears when a patient selects to add a new problem. The user can enter text into the boxes for the title and description. The date could be handled in multiple ways, we could implement 3 drop down selections for possible y/m/d, or could pull up a calendar widget and the user could select a date from there. When the create button is pressed, the problem is added to the users list of problems
 
 ## **Search page**
 
