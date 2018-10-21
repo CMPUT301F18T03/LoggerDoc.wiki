@@ -72,7 +72,7 @@ if the user clicks on the back button in the android ui it will return them to t
 
 Care giver clicks on browse patients
 
-<img src="https://imgur.com/Qnx1HB1.png" width="250" height="500">
+<img src="https://i.imgur.com/Rp9ESFV.png" width="250" height="500">
 
 <p>
 
@@ -87,7 +87,7 @@ list of patients of that care giver are shown or if no patients are of this care
 
 Care giver clicks on browse patients
 
-<img src="https://imgur.com/Qnx1HB1.png" width="250" height="500">
+<img src="https://i.imgur.com/Rp9ESFV.png" width="250" height="500">
 
 <p>
 
