@@ -3,8 +3,6 @@
 ## UC-01: Add a problem
 <img src="https://i.imgur.com/LROJnvg.png">
 
-<img src="https://i.imgur.com/YDn7rEz.png" width="150" height="300"> => <img src="https://i.imgur.com/TBP0Qw8.png" width="150" height="300"> => <img src="https://imgur.com/UlQIXpN.png" width="150" height="300"> => <img src="https://imgur.com/9mEASIY.png" width="150" height="300">
-
 (1) User will click on add problem
 
 (2) User will fill in problem title, pick a date and add a description
