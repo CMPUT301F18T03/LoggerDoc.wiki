@@ -54,6 +54,16 @@
 
 ## UC-07: Edit contact information
 
+<img src="https://imgur.com/xqon8Nw.png">
+
+(1) user clicks profile to view it
+
+(2) user adds their changes
+
+(3) if they are valid changes then the program saves and returns to the previous page
+
+(4) highlights invalid fields in red and les user fix mistakes
+
 ## UC-08: View profile
 
 <img src="https://i.imgur.com/V3ajGBo.png">
@@ -152,12 +162,69 @@
 
 ## UC-17: Searching a patient's records by keywords
 
-<img src="https://i.imgur.com/f59yx1u.png">
+<img src="https://i.imgur.com/wzuKFP2.png" width="250" height="500">
 
-(1) The user presses "search problems" from the list of a patient's problems.
+The user presses "search problems" from the list of a patient's problems.
 
-(2) The user is prompted with a search screen.
+<img src="https://i.imgur.com/kzPE4rd.png" width="250" height="500">
 
-(3) The user fills out the search boxes with chosen filter words, then presses search.
+The user is prompted with a search screen.
 
-(4) The user is returned to the list of problems, filtered by the provided keywords.
+<img src="https://i.imgur.com/o1UJp3M.png" width="250" height="500">
+
+The user fills out the search boxes with chosen filter words, then presses search.
+
+<img src="https://i.imgur.com/gD5tk6U.png" width="250" height="500">
+
+The user is returned to the list of problems, filtered by the provided keywords.
+
+## UC-20: Search for Problems of Patients:
+
+<img src="https://imgur.com/aAkwUT5.png">
+
+(1) User clicks on search icon
+
+(2) They than enter the desired search conditions
+
+(3) The program returns a list of search results in the list view
+
+## UC-21: Upload a Body Location Photograph:
+
+<img src="https://imgur.com/w5lL8FH.png">
+
+(1) User selects add image
+
+(2) they will be prompted to take an image or use a saved image
+
+saved:
+
+(3) user selects image they want to use
+
+(4) they click the add image button and are returned to the record with the image have been uploaded
+
+use camera:
+
+(3) user is sent to a camera app
+
+(4) they take the picture than the app return the picture and adds it to the record to be seen
+
+## UC-22: Offline Behaviour of the App
+
+<img src="https://imgur.com/5q049d6.png">
+
+(1)User makes an edit when system is offline
+
+(2) This edit will be stored localy until user comes back online
+
+(3) When user reconnects to the network the app will sync with server and all changes will still be there
+
+## UC-23: View Records
+
+<img src="https://imgur.com/zrmOyEg.png">
+
+(1) user clicks on a problem
+
+(2) user clicks on a record
+
+(3) user can scroll through the record and see all data associated with that record and edit if they wish
+
