@@ -90,17 +90,13 @@
 
 ## UC-12: Add comments to a problem
 
-<img src="https://i.imgur.com/MBdQkF8.png" width="250" height="500">
+<img src="https://i.imgur.com/jsukLnc.png">
 
-Caregiver is browsing the list of a given patient's problems, and selects one of the problems by clicking.
+(1) Caregiver is browsing the list of a given patient's problems, and selects one of the problems by clicking.
 
-<img src="https://i.imgur.com/AwwSaJY.png" width="250" height="500">
+(2) App shows the list of that problem's records.
 
-App shows the list of that problem's records.
-
-<img src="https://i.imgur.com/oPE7Kn6.png" width="250" height="500">
-
-Caregiver enters a comment into the field, which is automatically saved to the problem.
+(3) Caregiver enters a comment into the field, which is automatically saved to the problem.
 
 ## UC-13: Add a photograph to a record
 
