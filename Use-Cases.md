@@ -266,7 +266,7 @@
 |**Pre-condition**|The patient is viewing the problem (or record?)
 |**Post-condition**|Adds Geo Location on map and returns user to the problem/record screen|
 |**Basic Flow:**| |
-|1.|The user navigates to specific problem|
+|1.|The user navigates to specific record|
 |2.|The user clicks on the add Geo Location button|
 |3.|Map opens up|
 |4.|User can place a pin on the map of where they recorded the problem|
