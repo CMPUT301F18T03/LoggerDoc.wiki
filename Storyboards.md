@@ -1,20 +1,18 @@
 # Storyboards
 
-## UC-01:
+## UC-01: Add a problem
 
-## UC-02:
+## UC-02: Browse Problems
 
-<img src="https://imgur.com/pBoRQTL.png" width="250" height="500">
+<img src="https://imgur.com/pBoRQTL.png" width="165" height="300"> ====> <img src="https://imgur.com/EfZRBdV.png" width="165" height="300">
 
-User clicks where arrow point and browse problem ui appears
+(1) User clicks where arrow point and browse problem ui appears
 
-<img src="https://imgur.com/EfZRBdV.png" width="250" height="500">
+(2) This ui displays all problems or it displays a string saying "no problems to show"
 
-This ui displays all problems or it displays a string saying "no problems to show"
+## UC-03: Edit existing problems
 
-## UC-03:
-
-## UC-04:
+## UC-04: Delete a problem
 
 <img src="https://imgur.com/pBoRQTL.png" width="250" height="500">
 
@@ -32,7 +30,7 @@ Select desired problem to delete
 
 All field previously filled will be filled with the data there prior and clicking the delete button will delete the entry. the app return to the brows data page and the entry clicked on will no longer be there.
 
-## UC-05:
+## UC-05: Add a record to a problem
 
 <img src="https://imgur.com/lc9A4Pd.png" width="250" height="500">
 <p>
@@ -44,11 +42,11 @@ All field previously filled will be filled with the data there prior and clickin
 
 <img src="https://imgur.com/ua5LkS6.png" width="250" height="500">
 
-## UC-06:
+## UC-06: Create Profile
 
-## UC-07:
+## UC-07: Edit contact information
 
-## UC-08:
+## UC-08: View profile
 
 <img src="https://imgur.com/5pBa8xF.png" width="250" height="500">
 
@@ -64,7 +62,7 @@ if the user clicks on the back button in the android ui it will return them to t
 
 <img src="https://imgur.com/i3znZqd.png" width="250" height="500">
 
-## UC-09:
+## UC-09: View patients
 
 <img src="https://i.imgur.com/qbNheTy.png" width="250" height="500">
 
@@ -78,7 +76,7 @@ Care giver clicks on browse patients
 
 list of patients of that care giver are shown or if no patients are of this care giver print "No patients to show".
 
-## UC-10:
+## UC-10: Add patients
 
 <img src="https://i.imgur.com/qbNheTy.png" width="250" height="500">
 
@@ -112,7 +110,7 @@ ID DOESN'T EXIST:
 
 app returns to add patient for user to try again
 
-## UC-11
+## UC-11: Browse problems of a patient
 
 <img src="https://i.imgur.com/CUfskMm.png" width="250" height="500">
 
@@ -122,7 +120,7 @@ Caregiver is browsing list of patients, and can select one of the patients by cl
 
 App shows the list of that patient's problems.
 
-## UC-12
+## UC-12: Add comments to a problem
 
 <img src="https://i.imgur.com/MBdQkF8.png" width="250" height="500">
 
@@ -136,7 +134,7 @@ App shows the list of that problem's records.
 
 Caregiver enters a comment into the field, which is automatically saved to the problem.
 
-## UC-13
+## UC-13: Add a photograph to a record
 
 <img src="https://i.imgur.com/oMuZboX.png" width="250" height="500">
 
@@ -158,7 +156,7 @@ If they want to upload an existing photo, the user is then prompted to select an
 
 If the selected image file is too large, an error will be displayed.
 
-## UC-14
+## UC-14: Slideshow mode of photo records for a problem
 
 <img src="https://i.imgur.com/oF0rfoU.png" width="250" height="500">
 
