@@ -1,8 +1,8 @@
-## StoryBoard
+# Storyboard
 
-# uc-01:
+## UC-01:
 
-# uc-02:
+## UC-02:
 
 <img src="https://imgur.com/pBoRQTL.png" width="250" height="500">
 
@@ -12,10 +12,9 @@ User clicks where arrow point and browse problem ui appears
 
 This ui displays all problems or it displays a string saying "no problems to show"
 
-# uc-03:
+## UC-03:
 
-# uc-04:
-
+## UC-04:
 
 <img src="https://imgur.com/pBoRQTL.png" width="250" height="500">
 
@@ -25,17 +24,15 @@ User clicks browse problem and all problem are brought up
 
 Select desired problem to delete
 
-
 <img src="https://imgur.com/rSTEjD6.png" width="300" height="500">
 
 <p>
 
 <img src="https://imgur.com/EfZRBdV.png" width="250" height="500">
 
-
 All field previously filled will be filled with the data there prior and clicking the delete button will delete the entry. the app return to the brows data page and the entry clicked on will no longer be there.
 
-# uc-5.0:
+## UC-05:
 
 <img src="https://imgur.com/lc9A4Pd.png" width="250" height="500">
 <p>
@@ -46,11 +43,12 @@ All field previously filled will be filled with the data there prior and clickin
 <img src="https://imgur.com/LvjlDpo.png" width="250" height="500">
 
 <img src="https://imgur.com/ua5LkS6.png" width="250" height="500">
-# uc-6.0:
 
-# uc-7.0:
+## UC-06:
 
-# uc-8.0:
+## UC-07:
+
+## UC-08:
 
 <img src="https://imgur.com/5pBa8xF.png" width="250" height="500">
 
@@ -66,7 +64,7 @@ if the user clicks on the back button in the android ui it will return them to t
 
 <img src="https://imgur.com/i3znZqd.png" width="250" height="500">
 
-# uc-9.0:
+## UC-09:
 
 <img src="https://i.imgur.com/qbNheTy.png" width="250" height="500">
 
@@ -80,8 +78,7 @@ Care giver clicks on browse patients
 
 list of patients of that care giver are shown or if no patients are of this care giver print "No patients to show".
 
-# uc-10.0:
-
+## UC-10:
 
 <img src="https://i.imgur.com/qbNheTy.png" width="250" height="500">
 
@@ -115,7 +112,7 @@ ID DOESN'T EXIST:
 
 app returns to add patient for user to try again
 
-# uc-11.0
+## UC-11
 
 <img src="https://i.imgur.com/CUfskMm.png" width="250" height="500">
 
@@ -125,7 +122,7 @@ Caregiver is browsing list of patients, and can select one of the patients by cl
 
 App shows the list of that patient's problems.
 
-# uc-12.0
+## UC-12
 
 <img src="https://i.imgur.com/MBdQkF8.png" width="250" height="500">
 
