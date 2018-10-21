@@ -298,10 +298,10 @@
 |**ID**|**UC-17**|
 |-------------|-------------|
 |**Use Case Name**|Search For Problems|
-|**Participating Actors**|Patient|
-|**Goal**|User would like to search his/her problems using a set of specified keywords|
+|**Participating Actors**|Patient or Caregiver|
+|**Goal**|User would like to search problems using a set of specified keywords|
 |**Trigger**|User presses "Search" button|
-|**Pre-condition**|User is browsing his/her problems|
+|**Pre-condition**|User is browsing problems|
 |**Post-condition**|Problems that match the set of specified keywords appear|
 |**Basic Flow:**||
 |1.| User presses the "Search" button on "Browse Problems" page.|
@@ -316,27 +316,8 @@
 
 |**ID**|**UC-18**|
 |-------------|-------------|
-|**Use Case Name**|Search For Problems of a Patient|
-|**Participating Actors**|Caregiver|
-|**Goal**|User would like to search the patient's problems using a set of specified keywords|
-|**Trigger**|User presses "Search" button|
-|**Pre-condition**|User is browsing the patient's problems|
-|**Post-condition**|Problems that match the set of specified keywords appear|
-|**Basic Flow:**||
-|1.| User presses the "Search" button on "Browse Problems" page.|
-|2.| A search alert box appears|
-|3.| User enters keywords into one or more of the three fields ("Problem Keyword", "Geolocation Keyword", "BodyPart Keyword")|
-|4.| User presses "Search" button which exists the alert dialog box|
-|5.| The "Browse Problems" page shows the results of the search.|
-|**Exceptions:**||
-|4.1| All the fields are empty.
-|4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the patient.| 
-|**Related Artifacts:**| US 04.01.01, US 04.02.01, US 04.03.01|
-
-|**ID**|**UC-19**|
-|-------------|-------------|
 |**Title**|Search For Records|
-|**Participating Actors**|Patient|
+|**Participating Actors**|Patient or Caregiver|
 |**Goal**|User would like to search the records of a specific problem using a set of specified keywords|
 |**Trigger**|User presses "Search" button|
 |**Pre-condition**|User is browsing the records of a problem|
@@ -352,26 +333,7 @@
 |4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the user. 
 |**Related Artifacts:**| US 04.01.01, US 04.02.01, US 04.03.01|
 
-|**ID**|**UC-20**|
-|-------------|-------------|
-|**Title**|Search For Records of a Patient|
-|**Participating Actors**|Caregiver|
-|**Goal**|User would like to search the records of a specific problem for a patient using a set of specified keywords|
-|**Trigger**|User presses "Search" button|
-|**Pre-condition**|User is browsing the records of a problem for a patient|
-|**Post-condition**|Records that match the set of specified keywords appear|
-|**Basic Flow:**||
-|1.| User presses the "Search" button on "Problems" page.|
-|2.| A search alert box appears|
-|3.| User enters keywords into one or more of the three fields ("Record Keyword", "Geolocation Keyword", "BodyPart Keyword")|
-|4.| User presses "Search" button which exists the alert dialog box|
-|5.| The "Problem" page shows the results of the search.|
-|**Exceptions:**||
-|4.1| All the fields are empty.
-|4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the user. 
-|**Related Artifacts:**| US 04.01.01, US 04.02.01, US 04.03.01|
-
-|**ID**|**UC-21**|
+|**ID**|**UC-19**|
 |-------------|-------------|
 |**Title**|Upload a Body Location Photograph|
 |**Participating Actors**|Patient|
@@ -400,7 +362,7 @@
 |5.2.1| System associates the photograph with the back of the body|
 |**Related Artifacts:**| US 11.01.01, 11.03.01|
 
-|**ID**|**UC-22**|
+|**ID**|**UC-20**|
 |-------------|-------------|
 |**Title**|Offline Behaviour of the App|
 |**Participating Actors:**| Patient|
@@ -420,7 +382,7 @@
 |4.1.1.| System shows synchronization failed|
 |**Related Artifacts:**|US 08.01.01|
 
-|**ID**|**UC-23**|
+|**ID**|**UC-21**|
 |-------------|-------------|
 |**Title**|View Records|
 |**Participating Actors:**| Patient or Care Provider|
@@ -435,7 +397,7 @@
 |3.|User can see geo-location, body location, photo, timestamp.|
 |**Related Artifacts:**|US 02.01.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01|
 
-|ID       |UC-24|
+|**ID**       |**UC-22**|
 |--------------|---------------------------------------|
 |Use Case Name       |Add comments|
 |Participating Actors|Care Provider     |
@@ -448,7 +410,7 @@
 |2.| User adds a comment to the new record|
 |Related Artifacts:| US 02.07.01|
 
-|ID       |UC-25|
+|**ID  **     |**UC-23**|
 |--------------|---------------------------------------|
 |Use Case Name       |Add Body Location Record|
 |Participating Actors|Patient     |
@@ -467,7 +429,7 @@
 |2.2| User is prompted to create a body location image.|
 |Related Artifacts:| US 11.02.01, US 11.04.01|
 
-|ID       |UC-26|
+|**ID**       |**UC-24**|
 |--------------|---------------------------------------|
 |Use Case Name       |Wow Factor - Advertisements|
 |Participating Actors|Patient, Care Giver  |
