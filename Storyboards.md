@@ -36,15 +36,17 @@
 
 ## UC-05: Add a record to a problem
 
-<img src="https://imgur.com/lc9A4Pd.png" width="250" height="500">
-<p>
-<img src="https://imgur.com/gzfTJDR.png" width="250" height="500">
+<img src="https://imgur.com/lc9A4Pd.png" width="165" height="300"> =>
+<img src="https://imgur.com/gzfTJDR.png" width="165" height="300"> =>
+<img src="https://imgur.com/1LRRSGG.png" width="165" height="300"> =>
+<img src="https://imgur.com/LvjlDpo.png" width="165" height="300"> =>
+<img src="https://imgur.com/ua5LkS6.png" width="165" height="300"> 
 
-<img src="https://imgur.com/1LRRSGG.png" width="250" height="500">
+(1) user clicks their user id
 
-<img src="https://imgur.com/LvjlDpo.png" width="250" height="500">
+(2) from the user profile page they then click on the edit profile button
 
-<img src="https://imgur.com/ua5LkS6.png" width="250" height="500">
+(3) when they edit the profile if they violate any constraint that specific field will be highlighted red and the user will be given an opportunity to fix the mistake
 
 ## UC-06: Create Profile
 
@@ -52,55 +54,40 @@
 
 ## UC-08: View profile
 
-<img src="https://imgur.com/5pBa8xF.png" width="250" height="500">
+<img src="https://imgur.com/5pBa8xF.png" width="165" height="300"> =>
+<img src="https://imgur.com/L6dBUgG.png" width="165" height="300"> =>
+<img src="https://imgur.com/65z2Mbr.png" width="165" height="300"> =>
+<img src="https://imgur.com/i3znZqd.png" width="165" height="300"> 
 
-User clicks the user id button and brings up the user profile activity.
+(1) User clicks the user id button and brings up the user profile activity.
 
-<img src="https://imgur.com/L6dBUgG.png" width="250" height="500">
-
-<p>
-
-<img src="https://imgur.com/65z2Mbr.png" width="250" height="500">
-
-if the user clicks on the back button in the android ui it will return them to the home page. 
-
-<img src="https://imgur.com/i3znZqd.png" width="250" height="500">
+(2)if the user clicks on the back button in the android ui it will return them to the home page. 
 
 ## UC-09: View patients
 
-<img src="https://i.imgur.com/qbNheTy.png" width="250" height="500">
+<img src="https://i.imgur.com/qbNheTy.png" width="165" height="300"> =>
+<img src="https://i.imgur.com/Rp9ESFV.png" width="165" height="300"> =>
+<img src="https://imgur.com/B5e2uYN.png" width="165" height="300">
 
-Care giver clicks on browse patients
+(1)Care giver clicks on browse patients
 
-<img src="https://i.imgur.com/Rp9ESFV.png" width="250" height="500">
-
-<p>
-
-<img src="https://imgur.com/B5e2uYN.png" width="250" height="500">
-
-list of patients of that care giver are shown or if no patients are of this care giver print "No patients to show".
+(2)list of patients of that care giver are shown or if no patients are of this care giver print "No patients to show".
 
 ## UC-10: Add patients
 
-<img src="https://i.imgur.com/qbNheTy.png" width="250" height="500">
+<img src="https://i.imgur.com/qbNheTy.png" width="165" height="300"> =>
+<img src="https://i.imgur.com/Rp9ESFV.png" width="165" height="300"> =>
+<img src="https://imgur.com/B5e2uYN.png" width="165" height="300"> =>
+<img src="https://imgur.com/lACmzhE.png" width="165" height="300"> =>
+<img src="https://imgur.com/QS6hXDu.png" width="165" height="300">
 
-Care giver clicks on browse patients
 
-<img src="https://i.imgur.com/Rp9ESFV.png" width="250" height="500">
+(1) Care giver clicks on browse patients
 
-<p>
+(2) user clicks add patient and brings them to an add patient activity.
 
-<img src="https://imgur.com/B5e2uYN.png" width="250" height="500">
+(3) User now enters the patient id and clicks add the system now checks the user id exists.
 
-<p>
-
-<img src="https://imgur.com/lACmzhE.png" width="250" height="500">
-
-user clicks add patient and brings them to an add patient activity.
-
-<img src="https://imgur.com/QS6hXDu.png" width="250" height="500">
-
-User now enters the patient id and clicks add the system now checks the user id exists.
 
 ID EXISTS: 
 
