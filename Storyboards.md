@@ -128,21 +128,15 @@
 
 ## UC-15: Add a geo location to a record
 
-<img src="https://i.imgur.com/jN14qMe.png" width="250" height="500">
+<img src="https://i.imgur.com/tx4ht5Q.png">
 
-The user clicks on the "Add a Geo Location" button for a record.
+(1) The user clicks on the "Add a Geo Location" button for a record.
 
-<img src="https://i.imgur.com/Ne1xlOn.png" width="250" height="500">
+(2) If there is already a geo location associated with the record, the app asks if the user wants to overwrite it.
 
-If there is already a geo location associated with the record, the app asks if the user wants to overwrite it.
+(3) The user clicks on a location on the map to specify a geo location.
 
-<img src="https://i.imgur.com/RC9MWW0.png" width="250" height="500">
-
-The user clicks on a location on the map to specify a geo location.
-
-<img src="https://i.imgur.com/TDonPUr.png" width="250" height="500">
-
-The geo location is added and saved to the record.
+(4) The geo location is added and saved to the record.
 
 ## UC-15: Add a geo location to a record
 
