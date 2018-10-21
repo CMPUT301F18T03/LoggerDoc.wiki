@@ -152,18 +152,12 @@
 
 ## UC-17: Searching a patient's records by keywords
 
-<img src="https://i.imgur.com/wzuKFP2.png" width="250" height="500">
+<img src="https://i.imgur.com/f59yx1u.png">
 
-The user presses "search problems" from the list of a patient's problems.
+(1) The user presses "search problems" from the list of a patient's problems.
 
-<img src="https://i.imgur.com/kzPE4rd.png" width="250" height="500">
+(2) The user is prompted with a search screen.
 
-The user is prompted with a search screen.
+(3) The user fills out the search boxes with chosen filter words, then presses search.
 
-<img src="https://i.imgur.com/o1UJp3M.png" width="250" height="500">
-
-The user fills out the search boxes with chosen filter words, then presses search.
-
-<img src="https://i.imgur.com/gD5tk6U.png" width="250" height="500">
-
-The user is returned to the list of problems, filtered by the provided keywords.
+(4) The user is returned to the list of problems, filtered by the provided keywords.
