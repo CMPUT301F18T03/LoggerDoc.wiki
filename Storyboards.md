@@ -221,3 +221,21 @@ The app shows a map of all geo locations that have been tagged in records.
 <img src="https://i.imgur.com/eK78vT5.png" width="250" height="500">
 
 The user is returned to the patient's screen.
+
+## UC-17: Searching a patient's records by keywords
+
+<img src="https://i.imgur.com/wzuKFP2.png" width="250" height="500">
+
+The user presses "search problems" from the list of a patient's problems.
+
+<img src="https://i.imgur.com/kzPE4rd.png" width="250" height="500">
+
+The user is prompted with a search screen.
+
+<img src="https://i.imgur.com/o1UJp3M.png" width="250" height="500">
+
+The user fills out the search boxes with chosen filter words, then presses search.
+
+<img src="https://i.imgur.com/gD5tk6U.png" width="250" height="500">
+
+The user is returned to the list of problems, filtered by the provided keywords.
