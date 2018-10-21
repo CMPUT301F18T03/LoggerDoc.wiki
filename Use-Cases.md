@@ -323,14 +323,14 @@
 |**Pre-condition**|User is browsing the records of a problem|
 |**Post-condition**|Records that match the set of specified keywords appear|
 |**Basic Flow:**||
-|1.| User presses the "Search" button on "Problems" page.|
+|1.| User presses the "Search" button on "Records" page.|
 |2.| A search alert box appears|
 |3.| User enters keywords into one or more of the three fields ("Record Keyword", "Geolocation Keyword", "BodyPart Keyword")|
-|4.| User presses "Search" button which exists the alert dialog box|
-|5.| The "Problem" page shows the results of the search.|
+|4.| User presses "Search" button which exits the alert dialog box|
+|5.| The "Records" page shows the results of the search.|
 |**Exceptions:**||
 |4.1| All the fields are empty.
-|4.1.1| The alert dialog exits to the previous "Browse Problems" page showing all the problems of the user. 
+|4.1.1| The alert dialog exits to the previous "Records" page showing all the records of the problem. 
 |**Related Artifacts:**| US 04.01.01, US 04.02.01, US 04.03.01|
 
 |**ID**|**UC-19**|
