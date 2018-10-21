@@ -157,3 +157,25 @@ If they want to upload an existing photo, the user is then prompted to select an
 <img src="https://i.imgur.com/3CPPNAD.png" width="250" height="500">
 
 If the selected image file is too large, an error will be displayed.
+
+## UC-14
+
+<img src="https://i.imgur.com/oF0rfoU.png" width="250" height="500">
+
+The user selects "show slideshow" on the problem screen.
+
+<img src="https://i.imgur.com/plGpltv.png" width="250" height="500">
+
+If there are no images associated with the problem, an error will be displayed.
+
+<img src="https://i.imgur.com/Et4BcGH.png" width="250" height="500">
+
+The slideshow will be displayed and take up the full screen.
+
+<img src="https://i.imgur.com/7wqdRPN.png" width="250" height="500">
+
+Clicking on the displayed image will cycle the slideshow to the next image.
+
+<img src="https://i.imgur.com/cldYGiC.png" width="250" height="500">
+
+After the slideshow is completed, or if "back" is pressed, the user will be returned to the problem screen.
