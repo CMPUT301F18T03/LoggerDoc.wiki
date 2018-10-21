@@ -72,12 +72,7 @@
 
 ## UC-10: Add patients
 
-<img src="https://i.imgur.com/qbNheTy.png" width="165" height="300"> =>
-<img src="https://i.imgur.com/Rp9ESFV.png" width="165" height="300"> =>
-<img src="https://imgur.com/B5e2uYN.png" width="165" height="300"> =>
-<img src="https://imgur.com/lACmzhE.png" width="165" height="300"> =>
-<img src="https://imgur.com/QS6hXDu.png" width="165" height="300">
-
+<img src="https://i.imgur.com/synN6WK.png">
 
 (1) Care giver clicks on browse patients
 
