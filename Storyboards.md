@@ -42,11 +42,7 @@
 
 ## UC-05: Add a record to a problem
 
-<img src="https://imgur.com/lc9A4Pd.png" width="165" height="300"> =>
-<img src="https://imgur.com/gzfTJDR.png" width="165" height="300"> =>
-<img src="https://imgur.com/1LRRSGG.png" width="165" height="300"> =>
-<img src="https://imgur.com/LvjlDpo.png" width="165" height="300"> =>
-<img src="https://imgur.com/ua5LkS6.png" width="165" height="300"> 
+<img src="https://i.imgur.com/PLLhwhv.png">
 
 (1) user clicks their user id
 
