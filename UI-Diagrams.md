@@ -13,7 +13,7 @@ This is a map of problems of a patient. Each pin on the map represents a geo loc
 
 <img src="https://imgur.com/Xs1faFM.png" width="250" height="500">
 
-user can enter their log in info and login or highlight red if invalid input. user can also click create account and make an account from there.
+User can enter their log in info and login or highlight red if invalid input. user can also click create account and make an account from there.
 
 
 ## **Caregiver Home Page ui**
