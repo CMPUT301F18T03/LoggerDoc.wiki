@@ -2,6 +2,8 @@
 
 ## UC-01: Add a problem
 
+<img src="https://i.imgur.com/YDn7rEz.png" width="150" height="300"> ==> <img src="https://i.imgur.com/TBP0Qw8.png" width="150" height="300">
+
 ## UC-02: Browse Problems
 
 <img src="https://imgur.com/pBoRQTL.png" width="165" height="300"> ====> <img src="https://imgur.com/EfZRBdV.png" width="165" height="300">
@@ -14,8 +16,8 @@
 
 ## UC-04: Delete a problem
 
-<img src="https://imgur.com/pBoRQTL.png" width="165" height="300"> <img src="https://imgur.com/FkpCwpv.png" width="165" height="300"> 
-<img src="https://imgur.com/rSTEjD6.png" width="180" height="300"> 
+<img src="https://imgur.com/pBoRQTL.png" width="165" height="300"> ==> <img src="https://imgur.com/FkpCwpv.png" width="165" height="300">==>
+<img src="https://imgur.com/rSTEjD6.png" width="180" height="300"> ==>
 <img src="https://imgur.com/EfZRBdV.png" width="150" height="300">
 
 (1) User clicks browse problem and all problem are brought up
