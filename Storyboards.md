@@ -15,7 +15,7 @@
 ## UC-04: Delete a problem
 
 <img src="https://imgur.com/pBoRQTL.png" width="170" height="300"> <img src="https://imgur.com/FkpCwpv.png" width="190" height="300"> 
-<img src="https://imgur.com/rSTEjD6.png" width="210" height="300"> 
+<img src="https://imgur.com/rSTEjD6.png" width="190" height="300"> 
 <img src="https://imgur.com/EfZRBdV.png" width="170" height="300">
 
 (1) User clicks browse problem and all problem are brought up
