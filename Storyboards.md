@@ -60,10 +60,7 @@
 
 ## UC-08: View profile
 
-<img src="https://imgur.com/5pBa8xF.png" width="165" height="300"> =>
-<img src="https://imgur.com/L6dBUgG.png" width="165" height="300"> =>
-<img src="https://imgur.com/65z2Mbr.png" width="165" height="300"> =>
-<img src="https://imgur.com/i3znZqd.png" width="165" height="300"> 
+<img src="https://i.imgur.com/V3ajGBo.png">
 
 (1) User clicks the user id button and brings up the user profile activity.
 
