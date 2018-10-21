@@ -210,6 +210,10 @@ The geo location is added and saved to the record.
 
 A patient or caregiver can press the "View Problem Map" button on the main patient screen.
 
+<img src="https://i.imgur.com/UuqyCzC.png" width="250" height="500">
+
+If there is no internet connection, the app will display an error message.
+
 <img src="https://i.imgur.com/iDG5gBs.png" width="250" height="500">
 
 The app shows a map of all geo locations that have been tagged in records.
