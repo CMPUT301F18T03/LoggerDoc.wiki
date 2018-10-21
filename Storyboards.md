@@ -33,7 +33,7 @@
 
 ## UC-05: Add a record to a problem
 
-<img src="https://i.imgur.com/AxQHCp0.png" height="275">
+<img src="https://i.imgur.com/AxQHCp0.png" height="350">
 
 (1) user clicks their user id
 
