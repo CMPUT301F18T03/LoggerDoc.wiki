@@ -114,25 +114,17 @@
 
 ## UC-14: Slideshow mode of photo records for a problem
 
-<img src="https://i.imgur.com/oF0rfoU.png" width="250" height="500">
+<img src="https://i.imgur.com/GsSk1kF.png">
 
-The user selects "show slideshow" on the problem screen.
+(1) The user selects "show slideshow" on the problem screen.
 
-<img src="https://i.imgur.com/plGpltv.png" width="250" height="500">
+(2) If there are no images associated with the problem, an error will be displayed.
 
-If there are no images associated with the problem, an error will be displayed.
+(3) Otherwise, The slideshow will be displayed and take up the full screen.
 
-<img src="https://i.imgur.com/Et4BcGH.png" width="250" height="500">
+(4) Clicking on the displayed image will cycle the slideshow to the next image.
 
-The slideshow will be displayed and take up the full screen.
-
-<img src="https://i.imgur.com/7wqdRPN.png" width="250" height="500">
-
-Clicking on the displayed image will cycle the slideshow to the next image.
-
-<img src="https://i.imgur.com/cldYGiC.png" width="250" height="500">
-
-After the slideshow is completed, or if "back" is pressed, the user will be returned to the problem screen.
+(5) After the slideshow is completed, or if "back" is pressed, the user will be returned to the problem screen.
 
 ## UC-15: Add a geo location to a record
 
