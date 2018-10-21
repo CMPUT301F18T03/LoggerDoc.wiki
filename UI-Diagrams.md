@@ -13,9 +13,9 @@ This is a map of problems of a patient. Each pin on the map represents a geo loc
 
 ## **Caregiver Home Page ui**
 
-<img src="https://i.imgur.com/kXJ4q6l.png" width="250" height="500">
+<img src="https://i.imgur.com/qbNheTy.png" width="250" height="500">
 
-A caregiver/doctor profile will have a different home page. I'm not sure from the requirements if doctors have regular userid's like patients, if they do not then their name can be in the button at the top. Clicking this button will bring the doctor/caregiver to their profile. The browse patients button brings the doctor/caregiver to the list of patients registered to them. The order skipthedishes button is self explanatory, after so many years of school a doctor deserves a little bit of convenience.
+A caregiver/doctor profile will have a different home page. I'm not sure from the requirements if doctors have regular userid's like patients, if they do not then their name can be in the button at the top. Clicking this button will bring the doctor/caregiver to their profile. The browse patients button brings the doctor/caregiver to the list of patients registered to them. 
 
 
 
