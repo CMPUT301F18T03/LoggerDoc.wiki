@@ -194,6 +194,20 @@
 
 (4) The user is returned to the list of records, filtered by the provided keywords.
 
+## UC-19: Add a body image location photo
+
+<img src="https://i.imgur.com/jmkfbSt.png">
+
+(1) The user clicks the "add a body location" button from the record screen.
+
+(2) The user is prompted with whether they want to use an existing picture, or take a new picture. Taking a new picture opens the system camera (not storyboarded), while using an existing picture opens the gallery.
+
+(3) The user selects an image from the gallery or takes a picture.
+
+(4) The user selects whether this image should be associated with their front or back.
+
+(5) The user is returned to the record screen, and the body location image is associated with the record.
+
 ## UC-20: Search for Problems of Patients:
 
 <img src="https://imgur.com/aAkwUT5.png">
