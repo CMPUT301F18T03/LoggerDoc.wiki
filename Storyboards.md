@@ -170,7 +170,7 @@
 
 (4) The user is returned to the patient's screen.
 
-## UC-17: Searching a patient's records by keywords
+## UC-17: Searching a patient's problems by keywords
 
 <img src="https://i.imgur.com/f59yx1u.png">
 
@@ -181,6 +181,18 @@
 (3) The user fills out the search boxes with chosen filter words, then presses search.
 
 (4) The user is returned to the list of problems, filtered by the provided keywords.
+
+## UC-18: Search a problem's records by keywords
+
+<img src="https://i.imgur.com/JFvjEP7.png">
+
+(1) The user presses "search records" from the list of a problem's records.
+
+(2) The user is prompted with a search screen.
+
+(3) The user fills out the search boxes with chosen filter words, then presses search.
+
+(4) The user is returned to the list of records, filtered by the provided keywords.
 
 ## UC-20: Search for Problems of Patients:
 
