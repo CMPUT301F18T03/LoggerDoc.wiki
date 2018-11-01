@@ -19,6 +19,7 @@
 
 |**Task**|**Description**|**Priority**|**Associated Use Case**|
 |--------|---------------|------------|-----------------------|
+|Feedback| Address any TA feedback from the previous release date| High | -|
 |Implement profile functionality| Implement the functionality that allows a user to create a profile, view a profile, and edit a profile| High | UC-06, UC-07, UC-08|
 |Implement problem functionality| Implement the functionality that allows a user to create a problem, edit a problem and delete a problem | High |UC-01, UC-03, UC-04|
 |Implement the record functionality| Implement the functionality that lets a user add a record to problem | High | UC-05|
