@@ -8,10 +8,7 @@
 |Testing | Create basic tests for the model classes |
 |Initialize elasticSearch | Start on the elastic search functionality for the app. |
 
-## **Project Part 4 -- Half Way Prototype Deadline: Nov. 20, 2018 **
-
-**All of these Uses cases will be done for the release of Project part 4 including having server connectivity working through elasticsearch. Everything not done for the release of part 4 will be done for part 5. Focusing on basic functionality with server. as the classes are implemented should also be developing more detailed tests to test new functionality of the classes**
-
+## **Project Part 4 -- Release Date: Nov. 20, 2018 **
 
 **Legend**
 * **HIGH: Use cases with a high priority are items that need to be done as soon as possible. These items correlate with the basic functionality of the app**
@@ -20,16 +17,16 @@
 
 * **LOW: Use cases with a low priority are items that can be done last as we will need all of the prior use cases to be implemented for them to be added**
 
+|**Task**|**Description**|**Priority**|**Associated Use Case**|
+|--------|-----------|
+|Implement profile functionality| Implement the functionality that allows a user to create a profile, view a profile, and edit a profile| High | UC-06, UC-07, UC-08|
+|Implement problem functionality| Implement the functionality that allows a user to create a problem, edit a problem and delete a problem | High |UC-01, UC-03, UC-04|
+**All of these Uses cases will be done for the release of Project part 4 including having server connectivity working through elasticsearch. Everything not done for the release of part 4 will be done for part 5. Focusing on basic functionality with server. as the classes are implemented should also be developing more detailed tests to test new functionality of the classes**
+
 |**Use Case**           |**Priority**                         |**Date Completed**         |
 |-----------------------|-------------------------------------|---------------------------|
-|**UC-01 (Add a problem)** |     **High**                     | TBD                       |
-|**UC-02 (Browse a Problem)** |     **High**                  | TBD                       |
-|**UC-03 (Edit Existing Problem)** |  **Medium**              | TBD                       |
-|**UC-04 (Delete a problem)** |       **High**                | TBD                       |
+|**UC-02 (Browse a Problem)** |     **High**                  | TBD                       |\
 |**UC-05 (Add a record to problem)** |  **High**              | TBD                       |
-|**UC-06 (Create a profile)** |         **High**              | TBD                       |
-|**UC-07 (Edit Contact Information)** | **Medium**            | TBD                       |
-|**UC-08 (View Profile)** |     **High**                      | TBD                       |
 |**UC-09 (View Patients)** |    **Medium**                    | TBD                       |
 |**UC-10 (Add Patients)** |     **High**                      | TBD                       |
 |**UC-11 (Browse problems of patients)** | **Medium**         | TBD                       |
