@@ -1,8 +1,11 @@
-## **Project Part 3 -- planning Deadline: Nov. 2, 2018**
-All the uml planning and skeleton code for the major classes will be laid out. Basic testing for these cl;asses will also have been done. 
-There will also be start on the elastic search functionality for the app.
+## **Project Part 3 -- Release Date: Nov. 2, 2018**
 
-Address Feedback for previous part: We have gone through and updated the release plan with dates and more specifics on "code" like language to better describe what needs to be done.
+|**Task**|**Description**|
+|Feedback| Address any TA feedback for storyboarding, use cases, glossary and release planning.|
+|UML| Create a UML diagram for the major classes|
+|Skeleton code| Create skeleton code for the major tasks|
+|Testing| Create basic tests for the model classes|
+|Initialize elasticSearch| Start on the elastic search functionality for the app.|
 
 ## **Project Part 4 -- Half Way Prototype Deadline: Nov. 20, 2018 **
 
