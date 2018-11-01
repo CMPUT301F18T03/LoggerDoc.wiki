@@ -17,6 +17,7 @@
 
 * **LOW: Use cases with a low priority are items that can be done last as we will need all of the prior use cases to be implemented for them to be added**
 
+
 |**Task**|**Description**|**Priority**|**Associated Use Case**|
 |--------|-----------|
 |Implement profile functionality| Implement the functionality that allows a user to create a profile, view a profile, and edit a profile| High | UC-06, UC-07, UC-08|
