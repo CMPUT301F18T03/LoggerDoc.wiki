@@ -11,7 +11,7 @@
 
 (4) User is sent back to the browse problems screen and the new problem is added to problems list
 
-## UC-02: Browse Problems
+## UC-02:  Browse Problems
 
 <img src="https://i.imgur.com/9HpLzZo.png">
 
