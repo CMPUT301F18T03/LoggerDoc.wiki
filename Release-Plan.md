@@ -21,22 +21,16 @@
 |--------|-----------|
 |Implement profile functionality| Implement the functionality that allows a user to create a profile, view a profile, and edit a profile| High | UC-06, UC-07, UC-08|
 |Implement problem functionality| Implement the functionality that allows a user to create a problem, edit a problem and delete a problem | High |UC-01, UC-03, UC-04|
+|Implement the record functionality| Implement the functionality that lets a user add a record to problem | High | UC-05|
+|Browsing| Implement the browsing of patients, problems| High | UC-02, UC-11|
+|Searching| Implement the searching functionality for problems, and records with elasticSearch| High| UC-17, UC-18, UC-19, UC-20|
+|Photographs| Implement functionality that allows a user to add a photograph| Medium | UC-13, UC-21|
+|Caregiver Functionality| Allow the caregiver to add patients| High| UC-10|
 **All of these Uses cases will be done for the release of Project part 4 including having server connectivity working through elasticsearch. Everything not done for the release of part 4 will be done for part 5. Focusing on basic functionality with server. as the classes are implemented should also be developing more detailed tests to test new functionality of the classes**
 
 |**Use Case**           |**Priority**                         |**Date Completed**         |
 |-----------------------|-------------------------------------|---------------------------|
-|**UC-02 (Browse a Problem)** |     **High**                  | TBD                       |\
-|**UC-05 (Add a record to problem)** |  **High**              | TBD                       |
-|**UC-09 (View Patients)** |    **Medium**                    | TBD                       |
-|**UC-10 (Add Patients)** |     **High**                      | TBD                       |
-|**UC-11 (Browse problems of patients)** | **Medium**         | TBD                       |
 |**UC-12 (Add Comment to problem)** | **High**                | TBD                       |
-|**UC-13 (Add a photograph to a record)** | **Medium**        | TBD                       |
-|**UC-17 (Search for problems)** |  **Medium**                | TBD                       |
-|**UC-18 (Search for problems of a patient)** | **Low**       | TBD                       |
-|**UC-19 (Search for records)** | **High**                    | TBD                       |
-|**UC-20 (Search for records of a patient)** | **Low**        | TBD                       |
-|**UC-21 (Upload a body location photograph)** | **Medium**   | TBD                       |
 
 **Programming Requirements**
 1) The problem class will be fully implemented with using elastic search in order to store and access the various problems or a patient. This involves having the class be able to add, edit and delete problems correlating to a specific patient, keeping a record of all the problems that exist for a given patient, allowing care givers and patients to search for specific problem, and being able to display the problems to a list view in the specific ui.
