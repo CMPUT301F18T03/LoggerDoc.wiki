@@ -1,6 +1,12 @@
-## **Project Part 4 -- Half Way Prototype**
+## **Project Part 3 -- planning Deadline: Nov. 2, 2018**
+All the uml planning and skeleton code for the major classes will be laid out. Basic testing for these cl;asses will also have been done. 
+There will also be start on the elastic search functionality for the app.
 
-**All of these Uses cases will be done for the release of Project part 4 including having server connectivity working through elasticsearch. Everything not done for the release of part 4 will be done for part 5. Focusing on basic functionality with server.**
+Address Feedback for previous part: We have gone through and updated the release plan with dates and more specifics on "code" like language to better describe what needs to be done.
+
+## **Project Part 4 -- Half Way Prototype Deadline: Nov. 20, 2018 **
+
+**All of these Uses cases will be done for the release of Project part 4 including having server connectivity working through elasticsearch. Everything not done for the release of part 4 will be done for part 5. Focusing on basic functionality with server. as the classes are implemented should also be developing more detailed tests to test new functionality of the classes**
 
 
 **Legend**
@@ -31,9 +37,22 @@
 |**UC-20 (Search for records of a patient)** | **Low**        | TBD                       |
 |**UC-21 (Upload a body location photograph)** | **Medium**   | TBD                       |
 
+**Programming Requirements**
+1) The problem class will be fully implemented with using elastic search in order to store and access the various problems or a patient. This involves having the class be able to add, edit and delete problems correlating to a specific patient, keeping a record of all the problems that exist for a given patient, allowing care givers and patients to search for specific problem, and being able to display the problems to a list view in the specific ui.
+
+2) user classes(patients and care giver) implemented. These classes are responsible for handling all 
+user profile details. major components are that there is setters and getters for every  attribute, id, contact information, so on. For care givers it should have a collection of all their patients that can than be displayed in a list view. For patients they will also be able to find out who their care giver is within the class.
+
+3) Implement the record class. This involves having ways to add edit and remove record as well as a searching method to find specific record that the user is looking for. records are linked to patients and can find records for a specific patient. Records contain geo locations, pictures and text witch are all their individual classes or interfaces that need to be implements.
+
+4) All these classes have their own list versions, that act as controllers to modify the data that also need to implemented along with the classes themselves.
+
+Response to feedback from part 3: N/A
+
 ## Project Part 5 -- Final Release
 **The final release for LoggerDoc! All of these use cases are scheduled to be completed for the release of the app.
 These are Use Cases that are not as important to the core functionality of the app so they can be dealt with later.**
+
 
 |**Use Case**                         |**Priority**                      |**Date Completed**                |
 |-------------------------------------|----------------------------------|----------------------------------|
@@ -43,3 +62,4 @@ These are Use Cases that are not as important to the core functionality of the a
 |**UC-22 (Offline Behaviour of the app)** |       **Low**                | TBD                              |
 |**UC-26 (Wow Factor)**   |            **Low**                           | TBD                              |
 
+Response to feedback from part 4: N/A
