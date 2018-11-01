@@ -1,12 +1,12 @@
 ## **Project Part 3 -- Release Date: Nov. 2, 2018**
 
-|**Task**|**Description**|
+|**Task**|**Description** |
 |--------|-----------|
-|Feedback| Address any TA feedback for storyboarding, use cases, glossary and release planning.|
-|UML| Create a UML diagram for the major classes|
-|Skeleton code| Create skeleton code for the major tasks|
-|Testing| Create basic tests for the model classes|
-|Initialize elasticSearch| Start on the elastic search functionality for the app.|
+|Feedback | Address any TA feedback for storyboarding, use cases, glossary and release planning. |
+|UML | Create a UML diagram for the major classes |
+|Skeleton code | Create skeleton code for the major tasks |
+|Testing | Create basic tests for the model classes |
+|Initialize elasticSearch | Start on the elastic search functionality for the app. |
 
 ## **Project Part 4 -- Half Way Prototype Deadline: Nov. 20, 2018 **
 
