@@ -8,7 +8,7 @@
 |Testing | Create basic tests for the model classes |
 |Initialize elasticSearch | Start on the elastic search functionality for the app. |
 
-## **Project Part 4 -- Release Date: Nov. 20, 2018 **
+## Project Part 4 -- Release Date: Nov. 20, 2018 
 
 This release focuses on basic functionality with server and adding more functionality to the model classes. If new functionality is added, there will be more detailed test cases added. 
 
@@ -33,17 +33,19 @@ This release focuses on basic functionality with server and adding more function
 
 Note: All applicable classes have their own list versions, that act as controllers to modify the data that also need to implemented along with the classes themselves.
 
-## Project Part 5 -- Final Release
-**The final release for LoggerDoc! All of these use cases are scheduled to be completed for the release of the app.
-These are Use Cases that are not as important to the core functionality of the app so they can be dealt with later.**
+## Project Part 5 -- Release Date: December 3, 2018
 
+**Legend**
+* **HIGH: Use cases with a high priority are items that need to be done as soon as possible. These items correlate with the basic functionality of the app**
 
-|**Use Case**                         |**Priority**                      |**Date Completed**                |
-|-------------------------------------|----------------------------------|----------------------------------|
-|**UC-14 (Slideshow mode for photos)** |  **Low**                        | TBD                              | 
-|**UC-15 (Add GeoLocation on map for a record)** |   **Low**             | TBD                              | 
-|**UC-16 (View map of all records)** |                 **Low**           | TBD                              |
-|**UC-22 (Offline Behaviour of the app)** |       **Low**                | TBD                              |
-|**UC-26 (Wow Factor)**   |            **Low**                           | TBD                              |
+* **MEDIUM: Use cases with a medium priority are items that can be added after the app has basic functionality**
 
-Response to feedback from part 4: N/A
+* **LOW: Use cases with a low priority are items that can be done last as we will need all of the prior use cases to be implemented for them to be added**
+
+|**Task**|**Description**|**Priority**|**Associated Use Case**|
+|--------|---------------|------------|-----------------------|
+|Feedback| Address any TA feedback from the previous release date| High | - |
+|Implement slideshow| Implement slideshow functionality for the user| Low | UC-14 |
+|Implement geolocation| Create a map view that will show all geolocations recorded | Low | UC-15, UC-16 |
+|Implement offline behaviour| Implement functionality that will update information a user added while he/she was offline | Low | UC-22 |
+|Implement Wow Factor | Implement advertising throughout the app | Low | - |
