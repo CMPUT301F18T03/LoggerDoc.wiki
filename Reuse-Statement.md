@@ -1,6 +1,12 @@
+# LoggerDoc Reuse Statement
 * ### Displaying Ads -- [Google Ad Manager](https://developers.google.com/ad-manager/mobile-ads-sdk/android/quick-start)
 * ### Button Maker -- [Angry Tools](http://angrytools.com/android/button/)
 * ### Elastic Search -- [Elastic Search Documentation](https://www.elastic.co/)
 * ### Gson Library -- [Gson Library](https://github.com/google/gson)
 * ### Junit -- [Junit](https://junit.org/junit5/)
 * ### Espresso Unit Testing -- [Espresso](https://developer.android.com/training/testing/espresso/)
+* ### OkHttp -- [OkHttp](http://square.github.io/okhttp/)
+* ### Glide photo library -- [GlideApp](https://github.com/bumptech/glide)
+* ### Email Validation -- [Stack OverFlow](https://stackoverflow.com/questions/1819142/how-should-i-validate-an-e-mail-address)
+* ### Color picker -- [Material Palette](https://www.materialpalette.com/colors)
+* ### Google Maps Documentation -- [Google Maps Platform](https://developers.google.com/maps/documentation/android-sdk/intro)
