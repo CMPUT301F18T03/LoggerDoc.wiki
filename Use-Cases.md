@@ -433,7 +433,7 @@
 
 |**ID**|**UC-23**|
 |--------------|---------------------------------------|
-|**Use Case Name**       |Wow Factor - Advertisements|
+|**Use Case Name**|Wow Factor - Advertisements|
 |**Participating Actors**|Patient, Care Giver  |
 |**Goal**|Make money to support developers|
 |**Trigger**| User clicks on an ad |
@@ -447,3 +447,23 @@
 |1.0| User has no internet connection|
 |1.1| Ads are not displayed|
 |**Related Artifacts:**| Wow Factor |
+
+|**ID**|**UC-25**|
+|-------------|-------------|
+|**Title**|Edit Records|
+|**Participating Actors:**| Patient or Care Provider|
+|**Goal**|User changes aspects of a record.|
+|**Trigger**|User clicks "Edit".|
+|**Pre-condition**|User is viewing the details of a record|
+|**Post-condition**|N/A|
+|**Basic Flow:**||
+|1.|User can clicks "Edit"|
+|2.|The application shows an edit page for the record|
+|4.|User changes geo-location, body location, photo, and/or comment|
+|5.|User clicks "SAVE"|
+|**Exceptions**||
+|4.1| User would like to change the geolocation|
+|4.1.2| User selects the new geolocation on the map shown by using a long click|
+|4.1.3| Application shows the marker in the new location|
+|4.1.4| Go to 5|
+|**Related Artifacts:**|US 02.01.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01|
