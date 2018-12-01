@@ -16,6 +16,12 @@ This is a map of problems of a patient. Each pin on the map represents a geo loc
 User can enter their log in info and login or highlight red if invalid input. user can also click create account and make an account from there.
 
 
+## **QR Scanner Camera UI**
+
+<img src="https://i.imgur.com/jjrabPd.png" width="250" height="500">
+
+The background of this ui is the devices camera. The Outer square is area being scanned for qr codes, and the inner square is a qr code being scanned
+
 ## **Caregiver Home Page ui**
 
 <img src="https://i.imgur.com/qbNheTy.png" width="250" height="500">
