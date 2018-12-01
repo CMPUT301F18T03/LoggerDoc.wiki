@@ -110,18 +110,19 @@
 |**Post-condition**|Patient can create problems, edit and add records using the specified user id|
 |**Basic Flow:**||
 |1.|User inputs a user ID|
-|2.|Application checks if the user ID is taken|
-|3.|User inputs an email address|
-|4.|User inputs a phone number|
-|5.|User clicks "Create profile" button|
-|6.|User can log in to the application with their unique user ID|
+|2.|User inputs an email address|
+|3.|User inputs a phone number|
+|4.|User clicks either "Patient" or "Caregiver" button|
+|5.|Application checks if the user ID is taken|
+|6.|Applications creates the account|
+|7.|User can log in to the application with their unique user ID|
 |**Exceptions:**||
 |1.1| User inputs a user ID that is shorter than 8 characters|
 |1.1.2| The applications shows an error message and returns to 1|
 |2.1| The user ID is taken. 
 |2.1.2|The application shows an error message and returns to 1|
 |5.1| One of the fields (user ID, email address or phone number) is blank|
-|5.1.2|Field is highlighted in red and the profile is not created|
+|5.1.2|The application doesn't create the profile and returns to 1|
 |**Related Artifacts:**|US 03.01.01, US 03.01.02, US 03.01.03|
 
 |**ID**|**UC-07**|
@@ -135,12 +136,12 @@
 |**Basic Flow:**||
 |1.|User selects the "Edit Profile" button|
 |2.|User is taken to an Edit Profile screen|
-|3.|User is changes either the email address or phone number|
+|3.|User is changes either the email address and/or phone number|
 |4.|User selects the "Save Profile" button|
 |5.|The contact information is updated and saved|
 |**Exceptions**||
-|4.1|One of the fields (user ID, email address or phone number) is blank|
-|4.1.2|The empty field is highlighted in red and the profile is not saved|
+|4.1|One of the fields (email address or phone number) is blank|
+|4.1.2|The empty field is indicated by a red star and the user returns to 3.|
 |**Related Artifacts:**|US 03.01.01, US 03.01.02, US 03.01.03, US 03.02.01|
 
 |**ID**|**UC-08**|
@@ -169,7 +170,7 @@
 |2.|List of assigned patients is shown|
 |**Exceptions:**||
 |2.1| There are no patients to show|
-|2.2| The applications shows an empty string with "No patients to show" text|
+|2.2| The applications shows an empty screen with the add patient button displayed|
 |**Related Artifacts:**|US 06.01.01|
 
 |**ID**|**UC-10**|
@@ -199,7 +200,7 @@
 |**Post-condition**|N/A|
 |**Basic Flow:**| |
 |1.|User selects a patient|
-|2.|List of the select patient's problems is shown|
+|2.|List of the selected patient's problems is shown|
 |**Related Artifacts:**|US 06.01.01, US 07.01.02|
 
 |**ID**|**UC-12**|
@@ -212,9 +213,14 @@
 |**Post-condition**|The comment is associated with the patient's problem. The patient should be able to view the comment when viewing the problem|
 |**Basic Flow:**| |
 |1.|The user selects a problem|
-|2.|The application takes the user to a screen where all the record of the problem is shown|
-|3.|The user adds a comment in the comment field|
-|4.|The comment is then saved and associated with the selected problem.|
+|2.|The application takes the user to a screen where the problem is shown|
+|3.|The user clicks the "Add Comment" button|
+|4.|Dialog is shown with a text field|
+|5.|User enters the comment into the text field and clicks "SAVE"|
+|4.|The comment is then saved with the date and is associated with the selected problem.|
+|**Exception:**||
+|2.1| User clicks "Cancel"|
+|2.1.2| The application returns to the view problem page. 
 |**Related Artifacts:**|US 06.01.01, US 07.01.02, US 07.01.03|
 
 |**ID**|**UC-13**|
@@ -270,18 +276,17 @@
 |**Participating Actors**|Patient, Care Provider|
 |**Goal**|Patient will be able to pick a location on the map and add it to their record|
 |**Trigger**|User presses "Add Geolocation" button|
-|**Pre-condition**|The patient is viewing the problem (or record?)
+|**Pre-condition**|The patient is creating a record on the "Add Record" page|
 |**Post-condition**|Adds Geo Location on map and returns user to the problem/record screen|
 |**Basic Flow:**| |
 |1.|The user navigates to specific record|
 |2.|The user clicks on the add Geo Location button|
 |3.|Map opens up|
-|4.|User can place a pin on the map of where they recorded the problem|
-|5.|User can save selection and exit the map to return to the problem/record screen|
-|**Exception:**||
-|2.1| User already has picked a location for the record |
-|2.1.2| Alert user and ask if they want to overwrite previous Geo Location with new location|
-|**Related Artifacts:**|US 02.03.01, US 10.01.01, US 10.02.01|
+|4.|User can place a pin on the map of the desired location|
+|5.|User can save selection and exit the map to return to the add record screen|
+|6.|The application shows the coordinate on the screen.
+
+|**Related Artifacts:**|US 02.03.01, US 10.01.01|
 
 |**ID**|**UC-16**|
 |-------------|-------------|
@@ -289,17 +294,17 @@
 |**Participating Actors**|Patient, Care Provider|
 |**Goal**|Allows user to be able to view a map of all the records with locations |
 |**Trigger**|User presses the map icon|
-|**Pre-condition**| The patient or care provider is on the patients profile
+|**Pre-condition**| The patient or care provider is on the patient's homepage|
 |**Post-condition**| User can see all locations on a map of the patients records|
 |**Basic Flow:**| |
-|1.|User clicks on map icon from users profile|
+|1.|User clicks on "Problem Map" button from the home page|
 |2.|Map opens up and displays pins that user has placed|
-|3.|User can exit from map and be taken back to the patients profile|
+|3.|User can exit from map and be taken back to the homepage|
 |**Exception:**||
 |2.1| User has no internet |
 |2.1.2| Alerts the user they cannot connect to the internet to display patients Geo Locations|
 |3.1| Patient does not have any Geo Locations for any records |
-|3.1.1| Alerts user that there are no Geo Locations to display |
+|3.1.1| The application shows a map with no pins|
 |**Related Artifacts:**|US 02.03.01, US 10.01.01, US 10.02.01,US 10.03.01|
 
 |**ID**|**UC-17**|
