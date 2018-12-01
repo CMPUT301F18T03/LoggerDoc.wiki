@@ -10,18 +10,18 @@
 |**Basic Flow**:| |
 |1.| User selects the "+" button to create a problem|
 |2.| User inputs the title of the problem|
-|3.| User inputs the start date|
+|3.| User selects the start date and time|
 |4.| User inputs brief description of the problem|
-|5.| User selects "CREATE" button and the information is saved"|
-|6.| The application shows the problem in a list of problems?
+|5.| User selects "CREATE" button and the information is saved|
+|6.| The application shows the problem in a list of problems|
 |**Exceptions**||
 |2.1| User inputs a title that is longer than 30 characters|
-|2.1.1| The application needs to somehow restrict the user input beyond 30 characters|
+|2.1.1| An error message is shown and the user is returned to 2|
 |4.1| User inputs a description that is longer than 300 characters|
-|4.1.1|The application needs to somehow restrict the user inputs beyond 300 characters|
+|4.1.1|An error message is shown and the user is returned to 4|
 |6.1| User leaves the title, start date and description empty|
-|6.1.1| The application doesn't create problem. Should it display an error message?|
-|6.1.2| The application should return to 2?|
+|6.1.1| The application displays an error message|
+|6.1.2| The application returns to 2|
 |**Related Artifacts:**| US 01.01.01, US 01.01.02, US 01.01.03|
 
 |**ID**|**UC-02**|
@@ -37,30 +37,32 @@
 |2.| List of problems is shown. 
 |**Exceptions**| |
 |2.1| There are no problems shown.|
-|2.2| The applications shows an empty string with "No problems to show" text?|
+|2.2| The application shows a blank screen with the add a problem button and search problems button|
 |**Related Artifacts:**| US 01.02.01|
 
 |**ID**| **UC-03**|
 |------------|---------------------|
 |**Use Case Name**|Edit existing problem|
 |**Participating Actors**|Patient|
-|**Goal**|User wants to detail of existing problem|
+|**Goal**|User wants to edit the details of an existing problem|
 |**Trigger**| User presses the problem they want to view details about|
 |**Pre-condition**|A problem must exist|
 |**Post-condition**|The added record must be associated with the selected problem. Care-providers can view the record|
 |**Basic Flow:**| |
-|1.| User selects the problem from the list in "Browse Problems?"|
-|2.|An edit page with the problem details appear|
-|3.|User make a change to the title, start date or description|
-|4.|User selects "Save" button|
-|5.|The application shows the problem in the list from "Browse Problems?"|
+|1.|User selects the problem from the list in "Browse Problems"|
+|2.|A view page with the problem details appear|
+|3.|User clicks the edit button|
+|4.|An edit page appears with the problem details|
+|5.|User make a change to the title, start date or description|
+|6.|User selects "Save" button|
+|7.|The application returns to the view page of the problem.|
 |**Exceptions**| |
-|3.1|User leaves the title, start date or description empty"|
-|3.1.1|Field is highlighted in red and the changes are not saved|
-|3.2|User edits the title and the input is more than 30 characters|
-|3.2.1|Application shows an error message and returns to Step 3|
-|3.3|User edits the description and the input is more than 300 characters|
-|3.3.1|Application shows an error message and returns to Step 3|
+|5.1|User leaves the title or description empty"|
+|5.1.1|Red star is shown by the empty field and the changes are not saved. Return to 5|
+|5.2|User edits the title and the input is more than 30 characters|
+|5.2.1|Application shows an error message and returns to Step 5|
+|5.3|User edits the description and the input is more than 300 characters|
+|5.3.1|Application shows an error message and returns to Step 5|
 |**Related Artifacts:**|US 01.03.01, US 01.01.02, US 01.01.03, US 01.02.01,US 01.01.01|
 
 |**ID**|**UC-04**|
@@ -73,7 +75,8 @@
 |**Post-condition**|The problem is no longer shown in the "Browse Problems" page|
 |**Basic Flow:**| |
 |1.| The user selects the "Delete" button
-|2.| The user is taken back to the "Browse Problems" page and the deleted problem is no longer there|
+|2.| Application shows dialog box asking the user to confirm the deletion|
+|3.| The user is taken back to the "Browse Problems" page and the deleted problem is no longer there|
 |**Related Artifacts:**|US 01.04.01, US 01.02.01, US 01.03.01|
 
 |**ID**|**UC-05**|
@@ -86,11 +89,15 @@
 |**Post-condition**|The added record is saved and associated with the selected problem|
 |**Basic Flow:**||
 |1.| The User selects the "Add a record" button"|
-|2.| The User is presented the new record screen|
-|3.| The User can select from adding an image, location, or comment.|
-|4.| Depending on selection, the user will be prompted to take an image, select one from the gallery, or add a location from the map, or a text comment.|
-|5.| The User will add the data they wish to add.|
-|6.| The User presses save, and the record is saved.|
+|2.| Application shows the new record screen|
+|3.| User enters the title of the record|
+|4.| The User can select from adding an image, location, body location  and/or comment.|
+|5.| Depending on selection, the user will be prompted to take an image, select one from the gallery, or add a location from the map, or a text comment.|
+|6.| The User will add the data they wish to add.|
+|7.| The User presses save, and the record is saved.|
+|**Exceptions:**||
+|7.1| The title is blank|
+|7.1.2| Application shows an error message. Return to 3.|
 |**Related Artifacts:**|US 01.05.01|
 
 |**ID**|**UC-06**|
