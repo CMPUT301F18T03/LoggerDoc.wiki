@@ -11,7 +11,7 @@ This is a map of problems of a patient. Each pin on the map represents a geo loc
 
 ## **Login ui**
 
-<img src="https://imgur.com/Xs1faFM.png" width="250" height="500">
+<img src="https://i.imgur.com/MUfv1Nq.png" width="250" height="500">
 
 User can enter their log in info and login or highlight red if invalid input. user can also click create account and make an account from there.
 
@@ -33,7 +33,7 @@ Selecting any element of this list brings the caregiver to that patients browse 
 
 ## **Caregiver Add Patient**
 
-<img src="https://i.imgur.com/fW5j4MD.png" width="250" height="500">
+<img src="https://i.imgur.com/vlJVdc7.png" width="250" height="500">
 
 A caregiver can enter their patients user id here and press add. If there is a user with that ID, they are added to the caregivers list of patients. 
 
