@@ -1,0 +1,6 @@
+* ### Displaying Ads -- [Google Ad Manager](https://developers.google.com/ad-manager/mobile-ads-sdk/android/quick-start)
+* ### Button Maker -- [Angry Tools](http://angrytools.com/android/button/)
+* ### Elastic Search -- [Elastic Search Documentation](https://www.elastic.co/)
+* ### Gson Library -- [Gson Library](https://github.com/google/gson)
+* ### Junit -- [Junit](https://junit.org/junit5/)
+* ### Espresso Unit Testing -- [Espresso](https://developer.android.com/training/testing/espresso/)
