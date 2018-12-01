@@ -448,7 +448,7 @@
 |1.1| Ads are not displayed|
 |**Related Artifacts:**| Wow Factor |
 
-|**ID**|**UC-25**|
+|**ID**|**UC-24**|
 |-------------|-------------|
 |**Title**|Edit Records|
 |**Participating Actors:**| Patient or Care Provider|
