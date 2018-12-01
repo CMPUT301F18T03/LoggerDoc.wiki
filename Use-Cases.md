@@ -285,7 +285,6 @@
 |4.|User can place a pin on the map of the desired location|
 |5.|User can save selection and exit the map to return to the add record screen|
 |6.|The application shows the coordinate on the screen.
-
 |**Related Artifacts:**|US 02.03.01, US 10.01.01|
 
 |**ID**|**UC-16**|
@@ -467,3 +466,40 @@
 |4.1.3| Application shows the marker in the new location|
 |4.1.4| Go to 5|
 |**Related Artifacts:**|US 02.01.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01|
+
+|**ID**       |**UC-025**|
+|--------------|---------------------------------------|
+|**Use Case Name**       |Log In With QR Code|
+|**Participating Actors**|Patient or Care Provider      |
+|**Goal**  |The user wants to use a QR Code to log into the app|
+|**Trigger**| User presses the "Log In With QR Code" button|
+|**Pre-condition**| User must be on the login page, must have a valid user QR code to scan         |
+|**Post-condition**| The user is logged into the app and is viewing the home page|
+|**Basic Flow**:| |
+|1.| User selects the "Log In With QR Code" button|
+|2.| Application shows the QR scanner camera|
+|3.| User scans a QR code of the user they wish to log in as|
+|4.| Application reads the QR code and logs the user into the app|
+|**Exceptions**||
+|3.1| User scans a QR code that is not the qr code for a user in the app|
+|3.1.1| An error message is shown and the application returns to the login page|
+|**Related Artifacts:**| US 03.07.01 |
+
+|**ID**       |**UC-026**|
+|--------------|---------------------------------------|
+|**Use Case Name**       |Add Patient With QR Code|
+|**Participating Actors**|Care Provider      |
+|**Goal**  |The user wants to use a QR Code to add a patient to their patient list|
+|**Trigger**| User presses the "Add with QR Code" button|
+|**Pre-condition**| User must be on the Add Patient page and must have a valid patient qr code to scan|
+|**Post-condition**| The patient is added to the caregivers list of patients|
+|**Basic Flow**:| |
+|1.| User selects the "Add with QR Code" button|
+|2.| Application shows the QR scanner camera|
+|3.| User scans a QR code of the user they wish to add|
+|4.| Application reads the QR code and adds the user to their patient list|
+|**Exceptions**||
+|3.1| User scans a QR code that is not the qr code for a user in the app|
+|3.1.1| An error message is shown and the application returns to the add patient page|
+|**Related Artifacts:**| US 03.06.01 |
+
