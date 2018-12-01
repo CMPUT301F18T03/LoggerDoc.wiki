@@ -342,7 +342,7 @@
 |5.| The "Records" page shows the results of the search.|
 |**Exceptions:**||
 |4.1| All the fields are empty.
-|4.1.1| The alert dialog exits to the previous "Records" page showing all the records of the problem. 
+|4.1.1| The alert dialog exits to the previous "Records" page showing all the records of the problem.|
 |**Related Artifacts:**| US 04.01.01, US 04.02.01, US 04.03.01|
 
 |**ID**|**UC-19**|
@@ -398,18 +398,21 @@
 |-------------|-------------|
 |**Title**|View Records|
 |**Participating Actors:**| Patient or Care Provider|
-|**Goal**|User would like to view records for a problem|
-|**Trigger**|User goes to problem browser.|
-|**Pre-condition**|User is logged in|
+|**Goal**|User would like to view details of a record for a problem|
+|**Trigger**|User clicks "View Records".|
+|**Pre-condition**|User is viewing the details of a problem|
 |**Post-condition**|N/A|
 |**Basic Flow:**||
-|1.|User is presented with a list of their problems by title|
-|2.|User can click a problem to see a list of records|
-|2.|User can click a record to see additional information|
-|3.|User can see geo-location, body location, photo, timestamp.|
+|1.|User can clicks "View Records"|
+|2.|The application shows a list of records|
+|3.|User can click a record to see additional information|
+|4.|User can see geo-location, body location, photo, timestamp.|
+|**Exceptions**||
+|2.1| There are no records to show|
+|2.2| The applications shows an empty screen with the add record button displayed|
 |**Related Artifacts:**|US 02.01.01, US 02.03.01, US 02.04.01, US 02.05.01, US 02.06.01, US 02.08.01|
 
-|**ID  **     |**UC-22**|
+|**ID**|**UC-22**|
 |--------------|---------------------------------------|
 |**Use Case Name**       |Add Body Location Record|
 |**Participating Actors**|Patient     |
@@ -428,7 +431,7 @@
 |2.2| User is prompted to create a body location image.|
 |**Related Artifacts:**| US 11.02.01, US 11.04.01|
 
-|**ID**       |**UC-23**|
+|**ID**|**UC-23**|
 |--------------|---------------------------------------|
 |**Use Case Name**       |Wow Factor - Advertisements|
 |**Participating Actors**|Patient, Care Giver  |
