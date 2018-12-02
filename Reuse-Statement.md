@@ -7,7 +7,7 @@
 * ### Espresso Unit Testing -- [Espresso](https://developer.android.com/training/testing/espresso/)
 * ### OkHttp -- [OkHttp](http://square.github.io/okhttp/)
 * ### Glide photo library -- [GlideApp](https://github.com/bumptech/glide)
-* ### Email Validation by mindriot -- [Stack OverFlow](https://stackoverflow.com/questions/1819142/how-should-i-validate-an-e-mail-address)
+* ### Email Validation by mindriot -- [Stack OverFlow](https://stackoverflow.com/a/7882950)
 * ### Color picker -- [Material Palette](https://www.materialpalette.com/colors)
 * ### Google Maps Documentation -- [Google Maps Platform](https://developers.google.com/maps/documentation/android-sdk/intro)
 * ### QR Creation + Scanning -- [ZXing](https://opensource.google.com/projects/zxing)
