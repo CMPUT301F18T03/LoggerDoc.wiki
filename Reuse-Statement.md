@@ -10,3 +10,4 @@
 * ### Email Validation -- [Stack OverFlow](https://stackoverflow.com/questions/1819142/how-should-i-validate-an-e-mail-address)
 * ### Color picker -- [Material Palette](https://www.materialpalette.com/colors)
 * ### Google Maps Documentation -- [Google Maps Platform](https://developers.google.com/maps/documentation/android-sdk/intro)
+* ### QR Creation + Scanning -- [ZXing](https://opensource.google.com/projects/zxing)
