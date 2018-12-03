@@ -258,3 +258,34 @@ use camera:
 
 (3) user can scroll through the record and see all data associated with that record and edit if they wish
 
+## UC-24: Edit Records
+
+<img src="https://i.imgur.com/O8MkRal.png">
+
+(1) User clicks the edit record button while viewing a record
+
+(2) User is brought to the edit record page
+
+(3) User can edit any part of the record they like and can save the changes they make by pressing save
+
+(4) User is returned to the view record page and can see their edited changes
+
+## UC-25: Login With QR Code
+
+<img src="https://i.imgur.com/J1bdhjV.png">
+
+(1) User clicks the "log in with qr code" button on the login page
+
+(2) User scans a valid qr code that contains the ID of a user registered to the app
+
+(3) User is logged in and brought to the home page
+
+## UC-26: Add Patient With QR Code
+
+<img src="https://i.imgur.com/dTnxgQh.png">
+
+(1) Caregiver is viewing the add patient page and clicks the "add patient with qr code" button
+
+(2) Caregiver scans a valid qr code that contains the ID of a patient registered to the app
+
+(3) The scanned patient is added to the caregivers patient list
